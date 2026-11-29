@@ -44,39 +44,40 @@
 
 | # | Project | ⭐ |
 |---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 481361 |
-| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 31699 |
-| 3 | [lexmount/moli](https://github.com/lexmount/moli) | 24571 |
-| 4 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 24472 |
-| 5 | [google/artemis](https://github.com/google/artemis) | 18223 |
-| 6 | [yc-software/qm](https://github.com/yc-software/qm) | 15808 |
-| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 13831 |
-| 8 | [trycompai/crm](https://github.com/trycompai/crm) | 12303 |
-| 9 | [makecindy/cindy](https://github.com/makecindy/cindy) | 10740 |
-| 10 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 10304 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 482424 |
+| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 31809 |
+| 3 | [lexmount/moli](https://github.com/lexmount/moli) | 24603 |
+| 4 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 24594 |
+| 5 | [google/artemis](https://github.com/google/artemis) | 18250 |
+| 6 | [yc-software/qm](https://github.com/yc-software/qm) | 15947 |
+| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 13937 |
+| 8 | [trycompai/crm](https://github.com/trycompai/crm) | 12310 |
+| 9 | [makecindy/cindy](https://github.com/makecindy/cindy) | 10782 |
+| 10 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 10366 |
 
 ### 🧩 AI Skills Top
 
 | # | Project | ⭐ |
 |---|---|---|
-| 1 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 23155 |
-| 2 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 22066 |
-| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13055 |
-| 4 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 10848 |
-| 5 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 10707 |
-| 6 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 9923 |
-| 7 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 9673 |
-| 8 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 7952 |
-| 9 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 7749 |
-| 10 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | 7241 |
+| 1 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 23351 |
+| 2 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 22512 |
+| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13096 |
+| 4 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 10924 |
+| 5 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 10685 |
+| 6 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 9935 |
+| 7 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 9784 |
+| 8 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 8024 |
+| 9 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 7803 |
+| 10 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | 7291 |
 
 ## 📰 最新日报
 
-> ### [**2026-11-28**](daily/2026-11-28.md)
+> ### [**2026-11-29**](daily/2026-11-29.md)
 
 <details>
 <summary><b>📚 历史归档</b></summary>
 
+- [2026-11-29](daily/2026-11-29.md)
 - [2026-11-28](daily/2026-11-28.md)
 - [2026-11-27](daily/2026-11-27.md)
 - [2026-11-26](daily/2026-11-26.md)
