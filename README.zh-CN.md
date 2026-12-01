@@ -14,21 +14,21 @@
 每天自动搜集**广受好评的 AI 工具**与 **AI Skills**。
 
 - 🔍 **数据来源**：GitHub（近 2 天高 star 新项目）、Hacker News（高分讨论）
-- ⏰ **更新时间**：每天 08:00（北京时间）自动运行 — 已收录 220 个项目
+- ⏰ **更新时间**：每天 08:00（北京时间）自动运行 — 已收录 221 个项目
 - 🧹 **去重**：收录过的项目不会重复出现
 
 ## 🧭 分类浏览
 
 <table>
   <tr>
-    <td align="center" width="20%"><a href="CATEGORIES.md#agent">🤖<br/><b>智能体</b><br/><sub>AI Agent · 53</sub></a></td>
-    <td align="center" width="20%"><a href="CATEGORIES.md#coding">💻<br/><b>编程开发</b><br/><sub>Coding · 17</sub></a></td>
+    <td align="center" width="20%"><a href="CATEGORIES.md#agent">🤖<br/><b>智能体</b><br/><sub>AI Agent · 54</sub></a></td>
+    <td align="center" width="20%"><a href="CATEGORIES.md#coding">💻<br/><b>编程开发</b><br/><sub>Coding · 18</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#image-video">🎨<br/><b>图像视频</b><br/><sub>Image & Video · 30</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#audio">🎙<br/><b>音频语音</b><br/><sub>Audio & Voice · 9</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#writing">✍️<br/><b>写作</b><br/><sub>Writing · 9</sub></a></td>
   </tr>
   <tr>
-    <td align="center" width="20%"><a href="CATEGORIES.md#search">🔍<br/><b>搜索知识</b><br/><sub>Search & Knowledge · 28</sub></a></td>
+    <td align="center" width="20%"><a href="CATEGORIES.md#search">🔍<br/><b>搜索知识</b><br/><sub>Search & Knowledge · 27</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#devtools">🛠️<br/><b>开发工具</b><br/><sub>Dev Tools · 36</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#data">📊<br/><b>数据分析</b><br/><sub>Data & Analysis · 2</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#chat">💬<br/><b>对话助手</b><br/><sub>Chat & Assistant · 22</sub></a></td>
@@ -44,39 +44,40 @@
 
 | # | Project | ⭐ |
 |---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 483674 |
-| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 31903 |
-| 3 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 24726 |
-| 4 | [lexmount/moli](https://github.com/lexmount/moli) | 24666 |
-| 5 | [google/artemis](https://github.com/google/artemis) | 18278 |
-| 6 | [yc-software/qm](https://github.com/yc-software/qm) | 16072 |
-| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 14024 |
-| 8 | [trycompai/crm](https://github.com/trycompai/crm) | 12321 |
-| 9 | [makecindy/cindy](https://github.com/makecindy/cindy) | 10816 |
-| 10 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 10443 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 485610 |
+| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32015 |
+| 3 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 25036 |
+| 4 | [lexmount/moli](https://github.com/lexmount/moli) | 24771 |
+| 5 | [google/artemis](https://github.com/google/artemis) | 18313 |
+| 6 | [yc-software/qm](https://github.com/yc-software/qm) | 16149 |
+| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 14284 |
+| 8 | [trycompai/crm](https://github.com/trycompai/crm) | 12326 |
+| 9 | [makecindy/cindy](https://github.com/makecindy/cindy) | 10870 |
+| 10 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 10570 |
 
 ### 🧩 AI Skills Top
 
 | # | Project | ⭐ |
 |---|---|---|
-| 1 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 23606 |
-| 2 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 22932 |
-| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13153 |
-| 4 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 11001 |
-| 5 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 10715 |
-| 6 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 10023 |
-| 7 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 9954 |
-| 8 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 8127 |
-| 9 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 7878 |
-| 10 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | 7345 |
+| 1 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 23996 |
+| 2 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 23522 |
+| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13221 |
+| 4 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 11098 |
+| 5 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 10748 |
+| 6 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 10338 |
+| 7 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 9966 |
+| 8 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 8246 |
+| 9 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 7997 |
+| 10 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | 7387 |
 
 ## 📰 最新日报
 
-> ### [**2026-11-30**](daily/2026-11-30.md)
+> ### [**2026-12-01**](daily/2026-12-01.md)
 
 <details>
 <summary><b>📚 历史归档</b></summary>
 
+- [2026-12-01](daily/2026-12-01.md)
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-11-29](daily/2026-11-29.md)
 - [2026-11-28](daily/2026-11-28.md)
