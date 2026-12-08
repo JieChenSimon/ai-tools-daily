@@ -29,8 +29,8 @@
   "name": "franzenzenhofer/big-arrow-on-the-screen",
   "url": "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
   "desc": "Let your AI agents paint big arrows, boxes and text on your Mac screen. One CLI, click-through, gone by itself. Skill for Claude Code and Co…",
-  "stars": 897,
-  "stars_prev": 896,
+  "stars": 896,
+  "stars_prev": 897,
   "lang": "Swift",
   "category": "tool",
   "tags": [
@@ -40,10 +40,10 @@
   "desc_zh": "让 AI 智能体在 Mac 屏幕上画大箭头、方框和文字，CLI 一键调用，点透自动消失，Claude Code 可用",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 1,
    "activity": 5,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 3.3,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -54,8 +54,8 @@
   "name": "hypit-ai/hypit",
   "url": "https://github.com/hypit-ai/hypit",
   "desc": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one …",
-  "stars": 32625,
-  "stars_prev": 32526,
+  "stars": 32790,
+  "stars_prev": 32625,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -65,12 +65,12 @@
   "desc_zh": "用 AI 智能体克隆任何爆款视频：不止脚本，整套流程——换脸、换台词、换 B-roll，一次出 100 个变体",
   "quality": {
    "popularity": 5,
-   "momentum": 4,
+   "momentum": 5,
    "activity": 5,
    "docs": 5,
-   "overall": 4.8,
+   "overall": 5.0,
    "badges": [
-    "📈涨势好",
+    "🔥爆火",
     "🏆热门",
     "📚文档完善",
     "🛠️活跃维护"
@@ -81,8 +81,8 @@
   "name": "yc-software/qm",
   "url": "https://github.com/yc-software/qm",
   "desc": "Multiplayer agent harness for teams",
-  "stars": 16449,
-  "stars_prev": 16373,
+  "stars": 16519,
+  "stars_prev": 16449,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -107,8 +107,8 @@
   "name": "lexmount/moli",
   "url": "https://github.com/lexmount/moli",
   "desc": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-  "stars": 24960,
-  "stars_prev": 24926,
+  "stars": 24988,
+  "stars_prev": 24960,
   "lang": "Rust",
   "category": "tool",
   "tags": [
@@ -133,8 +133,8 @@
   "name": "google/artemis",
   "url": "https://github.com/google/artemis",
   "desc": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrat…",
-  "stars": 18469,
-  "stars_prev": 18437,
+  "stars": 18506,
+  "stars_prev": 18469,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -159,8 +159,8 @@
   "name": "trycompai/crm",
   "url": "https://github.com/trycompai/crm",
   "desc": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
-  "stars": 12387,
-  "stars_prev": 12371,
+  "stars": 12396,
+  "stars_prev": 12387,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -183,8 +183,8 @@
   "name": "Vincentwei1021/video-shotcraft",
   "url": "https://github.com/Vincentwei1021/video-shotcraft",
   "desc": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat …",
-  "stars": 25441,
-  "stars_prev": 25172,
+  "stars": 25759,
+  "stars_prev": 25441,
   "lang": "TypeScript",
   "category": "skill",
   "tags": [
@@ -210,8 +210,8 @@
   "name": "genspark-ai/genoffice",
   "url": "https://github.com/genspark-ai/genoffice",
   "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and…",
-  "stars": 13423,
-  "stars_prev": 13388,
+  "stars": 13471,
+  "stars_prev": 13423,
   "lang": "TypeScript",
   "category": "skill",
   "tags": [
@@ -237,8 +237,8 @@
   "name": "DuarteSantos8/openGym",
   "url": "https://github.com/DuarteSantos8/openGym",
   "desc": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see w…",
-  "stars": 25787,
-  "stars_prev": 25647,
+  "stars": 25978,
+  "stars_prev": 25787,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -264,8 +264,8 @@
   "name": "deeplethe/utopia",
   "url": "https://github.com/deeplethe/utopia",
   "desc": "World's first open-source enterprise world model.",
-  "stars": 9033,
-  "stars_prev": 9024,
+  "stars": 9045,
+  "stars_prev": 9033,
   "lang": "Rust",
   "category": "tool",
   "tags": [
@@ -289,8 +289,8 @@
   "name": "zai-org/ZCode",
   "url": "https://github.com/zai-org/ZCode",
   "desc": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
-  "stars": 9090,
-  "stars_prev": 9075,
+  "stars": 9108,
+  "stars_prev": 9090,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -301,11 +301,12 @@
   "quality": {
    "popularity": 5,
    "momentum": 3,
-   "activity": 4,
+   "activity": 5,
    "docs": 2,
-   "overall": 3.7,
+   "overall": 3.9,
    "badges": [
-    "🏆热门"
+    "🏆热门",
+    "🛠️活跃维护"
    ]
   }
  },
@@ -313,8 +314,8 @@
   "name": "CopilotKit/OpenBot",
   "url": "https://github.com/CopilotKit/OpenBot",
   "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any mode…",
-  "stars": 14810,
-  "stars_prev": 14755,
+  "stars": 14887,
+  "stars_prev": 14810,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -340,8 +341,8 @@
   "name": "larashero3-dotcom/lieflat-charts",
   "url": "https://github.com/larashero3-dotcom/lieflat-charts",
   "desc": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图…",
-  "stars": 7086,
-  "stars_prev": 7081,
+  "stars": 7099,
+  "stars_prev": 7086,
   "lang": "HTML",
   "category": "skill",
   "tags": [
@@ -365,8 +366,8 @@
   "name": "rehan-remade/universal-modder",
   "url": "https://github.com/rehan-remade/universal-modder",
   "desc": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal…",
-  "stars": 10087,
-  "stars_prev": 10068,
+  "stars": 10100,
+  "stars_prev": 10087,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -391,8 +392,8 @@
   "name": "s1dashu/ip-as-logo-skill",
   "url": "https://github.com/s1dashu/ip-as-logo-skill",
   "desc": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
-  "stars": 6835,
-  "stars_prev": 6825,
+  "stars": 6843,
+  "stars_prev": 6835,
   "lang": "-",
   "category": "skill",
   "tags": [
@@ -403,9 +404,9 @@
   "quality": {
    "popularity": 5,
    "momentum": 3,
-   "activity": 4,
+   "activity": 3,
    "docs": 4,
-   "overall": 4.1,
+   "overall": 3.9,
    "badges": [
     "🏆热门"
    ]
@@ -415,8 +416,8 @@
   "name": "miqdadbadjuber/anti-slop",
   "url": "https://github.com/miqdadbadjuber/anti-slop",
   "desc": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-  "stars": 10978,
-  "stars_prev": 10905,
+  "stars": 11047,
+  "stars_prev": 10978,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -441,8 +442,8 @@
   "name": "Ryze-AI-Adgent/open-seo-mcp-skills",
   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
   "desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
-  "stars": 11695,
-  "stars_prev": 11543,
+  "stars": 11759,
+  "stars_prev": 11695,
   "lang": "Shell",
   "category": "skill",
   "tags": [
@@ -452,12 +453,12 @@
   "desc_zh": "免费 SEO MCP 服务器 + 开源 SEO/GEO Skills：关键词研究、排名跟踪、审计、外链、AI 可见度",
   "quality": {
    "popularity": 5,
-   "momentum": 5,
+   "momentum": 4,
    "activity": 5,
    "docs": 5,
-   "overall": 5.0,
+   "overall": 4.8,
    "badges": [
-    "🔥爆火",
+    "📈涨势好",
     "🏆热门",
     "📚文档完善",
     "🛠️活跃维护"
@@ -468,8 +469,8 @@
   "name": "Louis-CFM/coucou",
   "url": "https://github.com/Louis-CFM/coucou",
   "desc": "A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Ant…",
-  "stars": 7603,
-  "stars_prev": 7592,
+  "stars": 7620,
+  "stars_prev": 7603,
   "lang": "Swift",
   "category": "tool",
   "tags": [
@@ -494,8 +495,8 @@
   "name": "eternityspring/shuohao-skills",
   "url": "https://github.com/eternityspring/shuohao-skills",
   "desc": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles,…",
-  "stars": 7529,
-  "stars_prev": 7509,
+  "stars": 7571,
+  "stars_prev": 7529,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -541,8 +542,8 @@
   "name": "danyuchn/asd-ste100-skill",
   "url": "https://github.com/danyuchn/asd-ste100-skill",
   "desc": "ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English.",
-  "stars": 7216,
-  "stars_prev": 7194,
+  "stars": 7260,
+  "stars_prev": 7216,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -567,8 +568,8 @@
   "name": "yetone/cumora",
   "url": "https://github.com/yetone/cumora",
   "desc": "Where agent teams gather. Cross-platform team chat where AI agents are first-class teammates — with cloud or bring-your-own (Claude Code / C…",
-  "stars": 4270,
-  "stars_prev": 4267,
+  "stars": 4274,
+  "stars_prev": 4270,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -591,8 +592,8 @@
   "name": "Leonxlnx/unlazy",
   "url": "https://github.com/Leonxlnx/unlazy",
   "desc": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget …",
-  "stars": 4584,
-  "stars_prev": 4573,
+  "stars": 4590,
+  "stars_prev": 4584,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -615,8 +616,8 @@
   "name": "AminBlg/SimpleEnglish",
   "url": "https://github.com/AminBlg/SimpleEnglish",
   "desc": "Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical",
-  "stars": 4818,
-  "stars_prev": 4811,
+  "stars": 4826,
+  "stars_prev": 4818,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -639,8 +640,8 @@
   "name": "Jakubantalik/thinking-orbs",
   "url": "https://github.com/Jakubantalik/thinking-orbs",
   "desc": "Dotted thought-orb loading indicators for AI & agent UIs, 9 tuned types, two sizes, auto dark/light",
-  "stars": 4185,
-  "stars_prev": 4182,
+  "stars": 4193,
+  "stars_prev": 4185,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -661,8 +662,8 @@
   "name": "tigerless-labs/agent-memory",
   "url": "https://github.com/tigerless-labs/agent-memory",
   "desc": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage…",
-  "stars": 4052,
-  "stars_prev": 4049,
+  "stars": 4053,
+  "stars_prev": 4052,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -685,7 +686,7 @@
   "name": "fuxicodex/Fuxi",
   "url": "https://github.com/fuxicodex/Fuxi",
   "desc": "FuXi is a fast, self-contained AI coding agent that lives in your terminal — edit code, run commands, and drive tools, with cost-aware routi…",
-  "stars": 3157,
+  "stars": 3158,
   "stars_prev": 3157,
   "lang": "Python",
   "category": "tool",
@@ -696,10 +697,10 @@
   "desc_zh": "终端里的高速 AI 编程智能体：改代码、跑命令、调工具，成本感知路由，自包含",
   "quality": {
    "popularity": 4,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 4,
    "docs": 5,
-   "overall": 3.7,
+   "overall": 4.0,
    "badges": [
     "📚文档完善"
    ]
@@ -709,8 +710,8 @@
   "name": "ZJU-REAL/Easel",
   "url": "https://github.com/ZJU-REAL/Easel",
   "desc": "An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Dou…",
-  "stars": 5222,
-  "stars_prev": 5159,
+  "stars": 5272,
+  "stars_prev": 5222,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -736,8 +737,8 @@
   "name": "nykooi1/vibe-wise",
   "url": "https://github.com/nykooi1/vibe-wise",
   "desc": "A Claude Code / Codex plugin that helps you learn how to build while AI writes the code.",
-  "stars": 4511,
-  "stars_prev": 4505,
+  "stars": 4513,
+  "stars_prev": 4511,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -758,8 +759,8 @@
   "name": "ShawnPana/phone-harness",
   "url": "https://github.com/ShawnPana/phone-harness",
   "desc": "let your agent control your phone",
-  "stars": 6822,
-  "stars_prev": 6787,
+  "stars": 6864,
+  "stars_prev": 6822,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -783,8 +784,8 @@
   "name": "shadcn-ui/lint",
   "url": "https://github.com/shadcn-ui/lint",
   "desc": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
-  "stars": 3830,
-  "stars_prev": 3828,
+  "stars": 3834,
+  "stars_prev": 3830,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -805,8 +806,8 @@
   "name": "zeronsh/zeron",
   "url": "https://github.com/zeronsh/zeron",
   "desc": "A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents.",
-  "stars": 3879,
-  "stars_prev": 3866,
+  "stars": 3889,
+  "stars_prev": 3879,
   "lang": "Rust",
   "category": "tool",
   "tags": [
@@ -829,8 +830,8 @@
   "name": "Nanako0129/sepia",
   "url": "https://github.com/Nanako0129/sepia",
   "desc": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, …",
-  "stars": 4048,
-  "stars_prev": 4037,
+  "stars": 4063,
+  "stars_prev": 4048,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -879,8 +880,8 @@
   "name": "nateherkai/scroll-craft",
   "url": "https://github.com/nateherkai/scroll-craft",
   "desc": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also availab…",
-  "stars": 5782,
-  "stars_prev": 5763,
+  "stars": 5806,
+  "stars_prev": 5782,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -890,11 +891,12 @@
   "desc_zh": "做高级沉浸式滚动网站的 Agent Skill，支持 Codex、Claude Code 等编程智能体",
   "quality": {
    "popularity": 5,
-   "momentum": 3,
+   "momentum": 4,
    "activity": 3,
    "docs": 5,
-   "overall": 4.1,
+   "overall": 4.3,
    "badges": [
+    "📈涨势好",
     "🏆热门",
     "📚文档完善"
    ]
@@ -904,8 +906,8 @@
   "name": "makecindy/cindy",
   "url": "https://github.com/makecindy/cindy",
   "desc": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-  "stars": 11046,
-  "stars_prev": 11012,
+  "stars": 11092,
+  "stars_prev": 11046,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -930,8 +932,8 @@
   "name": "EvoMap/AutoResearch",
   "url": "https://github.com/EvoMap/AutoResearch",
   "desc": "AI/ML research agents from idea to paper-ready evidence. An EvoMap open-source project.",
-  "stars": 3124,
-  "stars_prev": 3121,
+  "stars": 3125,
+  "stars_prev": 3124,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -952,8 +954,8 @@
   "name": "QwenAudio/qwen-audio-agent",
   "url": "https://github.com/QwenAudio/qwen-audio-agent",
   "desc": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
-  "stars": 3344,
-  "stars_prev": 3338,
+  "stars": 3351,
+  "stars_prev": 3344,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -976,8 +978,8 @@
   "name": "feder-cr/invisible_playwright_mcp",
   "url": "https://github.com/feder-cr/invisible_playwright_mcp",
   "desc": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefo…",
-  "stars": 693,
-  "stars_prev": 694,
+  "stars": 695,
+  "stars_prev": 693,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -987,10 +989,10 @@
   "desc_zh": "反反爬的 Playwright MCP 服务器：AI 智能体用隐身 Firefox 上网，Python 驱动，过验证码",
   "quality": {
    "popularity": 3,
-   "momentum": 1,
+   "momentum": 3,
    "activity": 4,
    "docs": 5,
-   "overall": 3.1,
+   "overall": 3.6,
    "badges": [
     "📚文档完善"
    ]
@@ -1000,8 +1002,8 @@
   "name": "zenstory-ai/drama-skills",
   "url": "https://github.com/zenstory-ai/drama-skills",
   "desc": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
-  "stars": 5456,
-  "stars_prev": 5425,
+  "stars": 5508,
+  "stars_prev": 5456,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1027,7 +1029,7 @@
   "name": "typesafe-ai/skills",
   "url": "https://github.com/typesafe-ai/skills",
   "desc": "Agent skills for building with TypeSafe's System One API",
-  "stars": 2939,
+  "stars": 2941,
   "stars_prev": 2939,
   "lang": "-",
   "category": "skill",
@@ -1038,10 +1040,10 @@
   "desc_zh": "基于 TypeSafe System One API 做开发的 Agent Skills",
   "quality": {
    "popularity": 4,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 3,
    "docs": 2,
-   "overall": 2.9,
+   "overall": 3.1,
    "badges": []
   }
  },
@@ -1049,8 +1051,8 @@
   "name": "chengyi-ai/native-subtitle-quote-image",
   "url": "https://github.com/chengyi-ai/native-subtitle-quote-image",
   "desc": "保留视频内嵌字幕，精确取帧并生成 3:4 社交长图的 Agent Skill",
-  "stars": 3037,
-  "stars_prev": 3035,
+  "stars": 3039,
+  "stars_prev": 3037,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1071,8 +1073,8 @@
   "name": "lennney/stop-that-shit",
   "url": "https://github.com/lennney/stop-that-shit",
   "desc": "Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for A…",
-  "stars": 4205,
-  "stars_prev": 4193,
+  "stars": 4218,
+  "stars_prev": 4205,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -1096,8 +1098,8 @@
   "name": "Appllama/appllama-skills",
   "url": "https://github.com/Appllama/appllama-skills",
   "desc": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-  "stars": 5841,
-  "stars_prev": 5800,
+  "stars": 5860,
+  "stars_prev": 5841,
   "lang": "-",
   "category": "skill",
   "tags": [
@@ -1107,12 +1109,11 @@
   "desc_zh": "不止研究，更要构建：把畅销 App 的模式变成原生级移动端界面的 Agent Skills",
   "quality": {
    "popularity": 5,
-   "momentum": 4,
+   "momentum": 3,
    "activity": 4,
    "docs": 4,
-   "overall": 4.3,
+   "overall": 4.1,
    "badges": [
-    "📈涨势好",
     "🏆热门"
    ]
   }
@@ -1121,8 +1122,8 @@
   "name": "Prism-Shadow/penguin-harness",
   "url": "https://github.com/Prism-Shadow/penguin-harness",
   "desc": "🐧 Unified and Stable RSI Platform",
-  "stars": 3407,
-  "stars_prev": 3399,
+  "stars": 3418,
+  "stars_prev": 3407,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -1145,8 +1146,8 @@
   "name": "QingYunA/answer-me-with-html",
   "url": "https://github.com/QingYunA/answer-me-with-html",
   "desc": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
-  "stars": 6866,
-  "stars_prev": 6847,
+  "stars": 6880,
+  "stars_prev": 6866,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -1171,8 +1172,8 @@
   "name": "redhat-et/ripwire",
   "url": "https://github.com/redhat-et/ripwire",
   "desc": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading…",
-  "stars": 2592,
-  "stars_prev": 2593,
+  "stars": 2593,
+  "stars_prev": 2592,
   "lang": "C++",
   "category": "tool",
   "tags": [
@@ -1182,10 +1183,10 @@
   "desc_zh": "AI 上下文的 ripgrep：零依赖 C++23 CLI + MCP 服务器，免读仓库直达想要的代码",
   "quality": {
    "popularity": 4,
-   "momentum": 1,
+   "momentum": 3,
    "activity": 5,
    "docs": 5,
-   "overall": 3.6,
+   "overall": 4.2,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -1196,8 +1197,8 @@
   "name": "kaankiziltug/logo-design-skill",
   "url": "https://github.com/kaankiziltug/logo-design-skill",
   "desc": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,4…",
-  "stars": 8660,
-  "stars_prev": 8591,
+  "stars": 8853,
+  "stars_prev": 8660,
   "lang": "HTML",
   "category": "skill",
   "tags": [
@@ -1207,14 +1208,15 @@
   "desc_zh": "Claude、Gemini CLI、Codex 等智能体用的全套 Logo 设计 Skill：原理、流程、SVG 工艺、测试工具",
   "quality": {
    "popularity": 5,
-   "momentum": 4,
-   "activity": 4,
+   "momentum": 5,
+   "activity": 5,
    "docs": 5,
-   "overall": 4.5,
+   "overall": 5.0,
    "badges": [
-    "📈涨势好",
+    "🔥爆火",
     "🏆热门",
-    "📚文档完善"
+    "📚文档完善",
+    "🛠️活跃维护"
    ]
   }
  },
@@ -1222,8 +1224,8 @@
   "name": "duty1g/x64dbg-mcp-server",
   "url": "https://github.com/duty1g/x64dbg-mcp-server",
   "desc": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Conne…",
-  "stars": 2958,
-  "stars_prev": 2956,
+  "stars": 2962,
+  "stars_prev": 2958,
   "lang": "Zig",
   "category": "tool",
   "tags": [
@@ -1246,7 +1248,7 @@
   "name": "xzf-thu/VoiceMem",
   "url": "https://github.com/xzf-thu/VoiceMem",
   "desc": "Infrastructure for the next generation of voice agents, designed to provide universal memory. It is divided into a left brain and a right br…",
-  "stars": 2908,
+  "stars": 2910,
   "stars_prev": 2908,
   "lang": "Python",
   "category": "tool",
@@ -1257,10 +1259,10 @@
   "desc_zh": "下一代语音智能体的基础设施：通用记忆，分左右脑架构",
   "quality": {
    "popularity": 4,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 3,
    "docs": 5,
-   "overall": 3.5,
+   "overall": 3.8,
    "badges": [
     "📚文档完善"
    ]
@@ -1270,8 +1272,8 @@
   "name": "QoderAI/better-harness",
   "url": "https://github.com/QoderAI/better-harness",
   "desc": "An open-source Harness Engineering platform for coding agents—define harnesses as code, run controlled experiments, inspect evidence, and co…",
-  "stars": 2498,
-  "stars_prev": 2495,
+  "stars": 2500,
+  "stars_prev": 2498,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -1294,8 +1296,8 @@
   "name": "Vincentwei1021/anything2explainer",
   "url": "https://github.com/Vincentwei1021/anything2explainer",
   "desc": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video…",
-  "stars": 3930,
-  "stars_prev": 3908,
+  "stars": 3961,
+  "stars_prev": 3930,
   "lang": "TypeScript",
   "category": "skill",
   "tags": [
@@ -1320,8 +1322,8 @@
   "name": "Kritt-ai/open-kritt",
   "url": "https://github.com/Kritt-ai/open-kritt",
   "desc": "Open-source, self-hosted AI vulnerability research tool that orchestrates agents to find and validate security issues in code.",
-  "stars": 2630,
-  "stars_prev": 2625,
+  "stars": 2638,
+  "stars_prev": 2630,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -1329,30 +1331,6 @@
   ],
   "first_seen": "2026-10-09",
   "desc_zh": "开源自托管 AI 漏洞研究工具：调度智能体发现并验证代码安全问题",
-  "quality": {
-   "popularity": 4,
-   "momentum": 3,
-   "activity": 4,
-   "docs": 5,
-   "overall": 4.0,
-   "badges": [
-    "📚文档完善"
-   ]
-  }
- },
- {
-  "name": "0xsline/OpenChatCut",
-  "url": "https://github.com/0xsline/OpenChatCut",
-  "desc": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotio…",
-  "stars": 3518,
-  "stars_prev": 3500,
-  "lang": "TypeScript",
-  "category": "skill",
-  "tags": [
-   "image-video"
-  ],
-  "first_seen": "2026-10-09",
-  "desc_zh": "开源、本地优先的对话式 AI 视频剪辑器：专业多轨时间线、Agent Skills、MCP 集成、Remotion 渲染",
   "quality": {
    "popularity": 4,
    "momentum": 3,
@@ -1366,11 +1344,37 @@
   }
  },
  {
+  "name": "0xsline/OpenChatCut",
+  "url": "https://github.com/0xsline/OpenChatCut",
+  "desc": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotio…",
+  "stars": 3538,
+  "stars_prev": 3518,
+  "lang": "TypeScript",
+  "category": "skill",
+  "tags": [
+   "image-video"
+  ],
+  "first_seen": "2026-10-09",
+  "desc_zh": "开源、本地优先的对话式 AI 视频剪辑器：专业多轨时间线、Agent Skills、MCP 集成、Remotion 渲染",
+  "quality": {
+   "popularity": 4,
+   "momentum": 4,
+   "activity": 5,
+   "docs": 5,
+   "overall": 4.4,
+   "badges": [
+    "📈涨势好",
+    "📚文档完善",
+    "🛠️活跃维护"
+   ]
+  }
+ },
+ {
   "name": "gnipbao/story-to-handdrawn-video",
   "url": "https://github.com/gnipbao/story-to-handdrawn-video",
   "desc": "Agent skill: convert Chinese story copy or ordered images into a hand-drawn diary-comic animation (silent MP4 picture track).",
-  "stars": 2587,
-  "stars_prev": 2585,
+  "stars": 2594,
+  "stars_prev": 2587,
   "lang": "HTML",
   "category": "skill",
   "tags": [
@@ -1391,8 +1395,8 @@
   "name": "memorax-ai/memorax-code",
   "url": "https://github.com/memorax-ai/memorax-code",
   "desc": "A memory plugin for AI coding that turns engineering experience, repository knowledge, and your way of working into memory that remains usef…",
-  "stars": 2291,
-  "stars_prev": 2287,
+  "stars": 2293,
+  "stars_prev": 2291,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -1416,8 +1420,8 @@
   "name": "MemTensor/memmy-agent",
   "url": "https://github.com/MemTensor/memmy-agent",
   "desc": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all…",
-  "stars": 2382,
-  "stars_prev": 2381,
+  "stars": 2383,
+  "stars_prev": 2382,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -1441,8 +1445,8 @@
   "name": "feitangyuan/onetake",
   "url": "https://github.com/feitangyuan/onetake",
   "desc": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an orac…",
-  "stars": 4925,
-  "stars_prev": 4866,
+  "stars": 4996,
+  "stars_prev": 4925,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1467,7 +1471,7 @@
   "name": "cbrock84/headcount",
   "url": "https://github.com/cbrock84/headcount",
   "desc": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regul…",
-  "stars": 2594,
+  "stars": 2612,
   "stars_prev": 2594,
   "lang": "Markdown",
   "category": "skill",
@@ -1478,10 +1482,10 @@
   "desc_zh": "按公司架构组织的智能体：15+ 部门、125+ Skill，各自独立安装，引用标准与规范",
   "quality": {
    "popularity": 4,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 5,
    "docs": 5,
-   "overall": 3.9,
+   "overall": 4.2,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -1492,8 +1496,8 @@
   "name": "coldteadotai/pr-lens",
   "url": "https://github.com/coldteadotai/pr-lens",
   "desc": "The fastest way to understand code",
-  "stars": 2475,
-  "stars_prev": 2474,
+  "stars": 2476,
+  "stars_prev": 2475,
   "lang": "TypeScript",
   "category": "skill",
   "tags": [
@@ -1516,8 +1520,8 @@
   "name": "coji/natural-japanese",
   "url": "https://github.com/coji/natural-japanese",
   "desc": "仕事の日本語を、読みやすくわかりやすく書く・直すための Agent Skill です。",
-  "stars": 2107,
-  "stars_prev": 2105,
+  "stars": 2111,
+  "stars_prev": 2107,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1528,9 +1532,9 @@
   "quality": {
    "popularity": 4,
    "momentum": 3,
-   "activity": 4,
+   "activity": 3,
    "docs": 3,
-   "overall": 3.6,
+   "overall": 3.4,
    "badges": []
   }
  },
@@ -1538,8 +1542,8 @@
   "name": "RinDig/icm-architect",
   "url": "https://github.com/RinDig/icm-architect",
   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing…",
-  "stars": 7592,
-  "stars_prev": 6303,
+  "stars": 9459,
+  "stars_prev": 7592,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1563,8 +1567,8 @@
   "name": "nanaism/yomiyasu",
   "url": "https://github.com/nanaism/yomiyasu",
   "desc": "AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese",
-  "stars": 3677,
-  "stars_prev": 3666,
+  "stars": 3687,
+  "stars_prev": 3677,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1575,18 +1579,20 @@
   "quality": {
    "popularity": 4,
    "momentum": 3,
-   "activity": 4,
+   "activity": 5,
    "docs": 4,
-   "overall": 3.8,
-   "badges": []
+   "overall": 4.0,
+   "badges": [
+    "🛠️活跃维护"
+   ]
   }
  },
  {
   "name": "tourmind-com/Tourmind-Booking-Skills",
   "url": "https://github.com/tourmind-com/Tourmind-Booking-Skills",
   "desc": "AI agent skills for end-to-end hotel and flight booking—compare live hotel rates across leading OTAs and suppliers, search and verify real-t…",
-  "stars": 2425,
-  "stars_prev": 2424,
+  "stars": 2435,
+  "stars_prev": 2425,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1597,12 +1603,11 @@
   "quality": {
    "popularity": 4,
    "momentum": 3,
-   "activity": 5,
+   "activity": 4,
    "docs": 5,
-   "overall": 4.2,
+   "overall": 4.0,
    "badges": [
-    "📚文档完善",
-    "🛠️活跃维护"
+    "📚文档完善"
    ]
   }
  },
@@ -1610,8 +1615,8 @@
   "name": "AMAP-ML/LongHorizon-Harness",
   "url": "https://github.com/AMAP-ML/LongHorizon-Harness",
   "desc": "The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and ma…",
-  "stars": 1914,
-  "stars_prev": 1912,
+  "stars": 1919,
+  "stars_prev": 1914,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -1635,8 +1640,8 @@
   "name": "achimala/dream-loop",
   "url": "https://github.com/achimala/dream-loop",
   "desc": "Agent skill for impressive 3D visuals using Blender + image gen + subagent critic",
-  "stars": 2675,
-  "stars_prev": 2665,
+  "stars": 2685,
+  "stars_prev": 2675,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -1659,8 +1664,8 @@
   "name": "Jakeschincariol/linkedin-agent-skill",
   "url": "https://github.com/Jakeschincariol/linkedin-agent-skill",
   "desc": "Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a huma…",
-  "stars": 4293,
-  "stars_prev": 4263,
+  "stars": 4319,
+  "stars_prev": 4293,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1684,8 +1689,8 @@
   "name": "jtydhr88/screenwriting-skills",
   "url": "https://github.com/jtydhr88/screenwriting-skills",
   "desc": "Professional agent skills for screenwriting, television writing and dramaturgy",
-  "stars": 2273,
-  "stars_prev": 2264,
+  "stars": 2284,
+  "stars_prev": 2273,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1706,8 +1711,8 @@
   "name": "Oldcircle/geo-sleuth",
   "url": "https://github.com/Oldcircle/geo-sleuth",
   "desc": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and show…",
-  "stars": 8269,
-  "stars_prev": 8227,
+  "stars": 8322,
+  "stars_prev": 8269,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1733,8 +1738,8 @@
   "name": "lemomo-ai/lemo-opuscar",
   "url": "https://github.com/lemomo-ai/lemo-opuscar",
   "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made ent…",
-  "stars": 26452,
-  "stars_prev": 25995,
+  "stars": 26906,
+  "stars_prev": 26452,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -1759,8 +1764,8 @@
   "name": "Vincentwei1021/video-talkcraft",
   "url": "https://github.com/Vincentwei1021/video-talkcraft",
   "desc": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 10…",
-  "stars": 2711,
-  "stars_prev": 2700,
+  "stars": 2725,
+  "stars_prev": 2711,
   "lang": "HTML",
   "category": "skill",
   "tags": [
@@ -1784,7 +1789,7 @@
   "name": "Paritok-official/paritok-4b-v1",
   "url": "https://github.com/Paritok-official/paritok-4b-v1",
   "desc": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits…",
-  "stars": 1418,
+  "stars": 1419,
   "stars_prev": 1418,
   "lang": "Python",
   "category": "tool",
@@ -1795,10 +1800,10 @@
   "desc_zh": "AI 编程智能体的无损压缩网关：首轮省 25% token，长会话省 85%+，塞进更长上下文",
   "quality": {
    "popularity": 4,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 4,
    "docs": 5,
-   "overall": 3.7,
+   "overall": 4.0,
    "badges": [
     "📚文档完善"
    ]
@@ -1830,8 +1835,8 @@
   "name": "aoci-spec/aoci-code",
   "url": "https://github.com/aoci-spec/aoci-code",
   "desc": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first M…",
-  "stars": 3238,
-  "stars_prev": 3226,
+  "stars": 3258,
+  "stars_prev": 3238,
   "lang": "Go",
   "category": "tool",
   "tags": [
@@ -1841,11 +1846,12 @@
   "desc_zh": "整个代码库与数据库结构的持久化 Git 版本地图，编程智能体动手前先读，本地优先",
   "quality": {
    "popularity": 4,
-   "momentum": 3,
+   "momentum": 4,
    "activity": 5,
    "docs": 5,
-   "overall": 4.2,
+   "overall": 4.4,
    "badges": [
+    "📈涨势好",
     "📚文档完善",
     "🛠️活跃维护"
    ]
@@ -1855,8 +1861,8 @@
   "name": "boyang-hu/website-rebuild-skill",
   "url": "https://github.com/boyang-hu/website-rebuild-skill",
   "desc": "复刻网站的 Agent Skill：抓只读镜像、从压缩代码逐行还原、自动比对验收。An agent skill that mirrors a website, rebuilds it from the minified code, and verifies the result …",
-  "stars": 1904,
-  "stars_prev": 1899,
+  "stars": 1921,
+  "stars_prev": 1904,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -1879,8 +1885,8 @@
   "name": "yuezhiai/jonex",
   "url": "https://github.com/yuezhiai/jonex",
   "desc": "All-in-One Multimodal Parsing Engine + Ontology-Powered, LLM Wiki-Driven AI-Ready Knowledge Engine",
-  "stars": 1889,
-  "stars_prev": 1869,
+  "stars": 1921,
+  "stars_prev": 1889,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -1929,8 +1935,8 @@
   "name": "Jakeschincariol/replica-skill",
   "url": "https://github.com/Jakeschincariol/replica-skill",
   "desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-  "stars": 11720,
-  "stars_prev": 11634,
+  "stars": 11818,
+  "stars_prev": 11720,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -1956,7 +1962,7 @@
   "url": "https://github.com/2akouwu/reverify",
   "desc": "Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Ground…",
   "stars": 1365,
-  "stars_prev": 1362,
+  "stars_prev": 1365,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -1966,10 +1972,10 @@
   "desc_zh": "别让 AI 胡编：它提议、确定性工具裁决，每条断言都用证据对 ground truth 校验",
   "quality": {
    "popularity": 4,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 3,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 3.5,
    "badges": [
     "📚文档完善"
    ]
@@ -1979,8 +1985,8 @@
   "name": "Anionex/agent-vision-toolkit",
   "url": "https://github.com/Anionex/agent-vision-toolkit",
   "desc": "为纯文本模型\"看图“设计更好的视觉工具箱和技能，支持多图理解，图片问答，前端UI还原、GUI 自动化等，并可选无缝接入多个主流agent，直接识别粘贴图片｜ A vision toolkit and skill designed for text-only llms — imag…",
-  "stars": 1267,
-  "stars_prev": 1265,
+  "stars": 1268,
+  "stars_prev": 1267,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -2003,8 +2009,8 @@
   "name": "cinderline/northcinder",
   "url": "https://github.com/cinderline/northcinder",
   "desc": "Open-source MCP server for comparing products and asking the buyer before purchase.",
-  "stars": 1145,
-  "stars_prev": 1147,
+  "stars": 1144,
+  "stars_prev": 1145,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -2025,8 +2031,8 @@
   "name": "youngyangyang04/llm-master",
   "url": "https://github.com/youngyangyang04/llm-master",
   "desc": "大模型（LLM）全栈学习路线与中文教程🔥：覆盖 Prompt Engineering、RAG、AI Agent、MCP、微调、模型部署、Transformer、AI 编程与大厂面试，从入门到生产实践。",
-  "stars": 1831,
-  "stars_prev": 1818,
+  "stars": 1850,
+  "stars_prev": 1831,
   "lang": "-",
   "category": "tool",
   "tags": [
@@ -2047,8 +2053,8 @@
   "name": "shadcn-ui/chatbot-template",
   "url": "https://github.com/shadcn-ui/chatbot-template",
   "desc": "A minimal chatbot template built with Next.js, AI SDK, shadcn/ui, shadcn/react, shadcn/typeset. It runs on the Vercel AI Gateway.",
-  "stars": 1220,
-  "stars_prev": 1219,
+  "stars": 1221,
+  "stars_prev": 1220,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -2059,18 +2065,20 @@
   "quality": {
    "popularity": 4,
    "momentum": 3,
-   "activity": 3,
+   "activity": 5,
    "docs": 3,
-   "overall": 3.4,
-   "badges": []
+   "overall": 3.8,
+   "badges": [
+    "🛠️活跃维护"
+   ]
   }
  },
  {
   "name": "echris6/motion-video-kit",
   "url": "https://github.com/echris6/motion-video-kit",
   "desc": "Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar,…",
-  "stars": 1501,
-  "stars_prev": 1498,
+  "stars": 1504,
+  "stars_prev": 1501,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -2091,8 +2099,8 @@
   "name": "kerpopule/hermes-jev-skills",
   "url": "https://github.com/kerpopule/hermes-jev-skills",
   "desc": "Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)",
-  "stars": 1382,
-  "stars_prev": 1380,
+  "stars": 1387,
+  "stars_prev": 1382,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -2103,19 +2111,17 @@
   "quality": {
    "popularity": 4,
    "momentum": 3,
-   "activity": 5,
+   "activity": 4,
    "docs": 3,
-   "overall": 3.8,
-   "badges": [
-    "🛠️活跃维护"
-   ]
+   "overall": 3.6,
+   "badges": []
   }
  },
  {
   "name": "jaredrhod/fullstack-agent",
   "url": "https://github.com/jaredrhod/fullstack-agent",
   "desc": "Give your AI a full stack: memory, voice, face, and hands. This is the \"I want an AI agent\" shortcut. It sets up the entire jaredrhod stack …",
-  "stars": 1309,
+  "stars": 1310,
   "stars_prev": 1309,
   "lang": "Batchfile",
   "category": "tool",
@@ -2126,10 +2132,10 @@
   "desc_zh": "给你的 AI 配齐全栈：记忆、语音、脸和手。想要 AI 智能体的一键方案",
   "quality": {
    "popularity": 4,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 2,
    "docs": 3,
-   "overall": 2.9,
+   "overall": 3.1,
    "badges": []
   }
  },
@@ -2138,7 +2144,7 @@
   "url": "https://github.com/undefined-ui/second-brain-os",
   "desc": "Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list.",
   "stars": 1657,
-  "stars_prev": 1656,
+  "stars_prev": 1657,
   "lang": "HTML",
   "category": "skill",
   "tags": [
@@ -2148,10 +2154,10 @@
   "desc_zh": "会自我维护的 AI 第二大脑：完整指南、初始知识库、Agent Skills 与脚本，在 Claude 里自组织",
   "quality": {
    "popularity": 4,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 3,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 3.5,
    "badges": [
     "📚文档完善"
    ]
@@ -2161,8 +2167,8 @@
   "name": "panxunying/ai-coding-welfare",
   "url": "https://github.com/panxunying/ai-coding-welfare",
   "desc": "AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的 API 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价格每 6 小时自动更新，附一键配置脚本 | Free Claude Code & Codex API credits dire…",
-  "stars": 1486,
-  "stars_prev": 1474,
+  "stars": 1496,
+  "stars_prev": 1486,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -2186,8 +2192,8 @@
   "name": "punkpeye/awesome-remote-mcp-servers",
   "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
   "desc": "A collection of remote MCP servers.",
-  "stars": 5081,
-  "stars_prev": 4990,
+  "stars": 5160,
+  "stars_prev": 5081,
   "lang": "-",
   "category": "tool",
   "tags": [
@@ -2213,7 +2219,7 @@
   "url": "https://github.com/AgriciDaniel/compass",
   "desc": "Compass: run your whole life out of Obsidian. Daily questions, quarterly retreats, planning, habits, tasks, writing, and an AI assistant in …",
   "stars": 1076,
-  "stars_prev": 1074,
+  "stars_prev": 1076,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -2223,10 +2229,10 @@
   "desc_zh": "用 Obsidian 经营整个人生：每日提问、季度复盘、规划、习惯、任务、写作，内置 AI 助手",
   "quality": {
    "popularity": 4,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 3,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 3.5,
    "badges": [
     "📚文档完善"
    ]
@@ -2258,8 +2264,8 @@
   "name": "HexRaysSA/ida-mcp",
   "url": "https://github.com/HexRaysSA/ida-mcp",
   "desc": "Official Hex-Rays IDA MCP Server.",
-  "stars": 1744,
-  "stars_prev": 1741,
+  "stars": 1756,
+  "stars_prev": 1744,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -2283,7 +2289,7 @@
   "url": "https://github.com/karanb192/itr-wala",
   "desc": "File your Indian income tax return (ITR) from your terminal. Deterministic tax engine, both regimes, AY 2026-27. Claude Code / Codex / Gemin…",
   "stars": 893,
-  "stars_prev": 894,
+  "stars_prev": 893,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -2293,10 +2299,10 @@
   "desc_zh": "在终端里报印度个税（ITR）：确定性税引擎，双税制，AY 2026-27，Claude Code / Codex / Gemini 可用",
   "quality": {
    "popularity": 3,
-   "momentum": 1,
+   "momentum": 2,
    "activity": 5,
    "docs": 5,
-   "overall": 3.3,
+   "overall": 3.5,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -2333,7 +2339,7 @@
   "url": "https://github.com/okf-memory/okf-agent-memory",
   "desc": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and…",
   "stars": 886,
-  "stars_prev": 884,
+  "stars_prev": 886,
   "lang": "Go",
   "category": "tool",
   "tags": [
@@ -2343,13 +2349,12 @@
   "desc_zh": "AI 编程智能体的 Git 原生持久记忆：实现 Google OKF v0.2，内存 BM25 搜索亚 300 微秒，内嵌 MCP 服务器",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
-   "activity": 5,
+   "momentum": 2,
+   "activity": 4,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 3.3,
    "badges": [
-    "📚文档完善",
-    "🛠️活跃维护"
+    "📚文档完善"
    ]
   }
  },
@@ -2357,8 +2362,8 @@
   "name": "calmrocks/ai-engineer-notebooks",
   "url": "https://github.com/calmrocks/ai-engineer-notebooks",
   "desc": "Hands-on, framework-free Colab notebooks for the AI Engineer / Forward Deployed Engineer (FDE) skill set — model APIs, structured output, to…",
-  "stars": 777,
-  "stars_prev": 773,
+  "stars": 780,
+  "stars_prev": 777,
   "lang": "Jupyter Notebook",
   "category": "skill",
   "tags": [
@@ -2381,8 +2386,8 @@
   "name": "wangzhishou/OneBox",
   "url": "https://github.com/wangzhishou/OneBox",
   "desc": "A free AI agent & toolbox for Android | 一站式安卓 AI 智能体 & 工具箱",
-  "stars": 1240,
-  "stars_prev": 1236,
+  "stars": 1244,
+  "stars_prev": 1240,
   "lang": "Kotlin",
   "category": "tool",
   "tags": [
@@ -2405,8 +2410,8 @@
   "name": "amitshekhariitbhu/ai-system-design",
   "url": "https://github.com/amitshekhariitbhu/ai-system-design",
   "desc": "AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Agents step by step.",
-  "stars": 1176,
-  "stars_prev": 1173,
+  "stars": 1181,
+  "stars_prev": 1176,
   "lang": "Markdown",
   "category": "tool",
   "tags": [
@@ -2429,8 +2434,8 @@
   "name": "AnotiaWang/awesome-decision-models",
   "url": "https://github.com/AnotiaWang/awesome-decision-models",
   "desc": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, bench…",
-  "stars": 766,
-  "stars_prev": 765,
+  "stars": 768,
+  "stars_prev": 766,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -2455,7 +2460,7 @@
   "url": "https://github.com/OpenLabs-so/openanalytics",
   "desc": "Open-source, privacy-first and cookieless web analytics with revenue attribution and an MCP server.",
   "stars": 657,
-  "stars_prev": 655,
+  "stars_prev": 657,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -2465,10 +2470,10 @@
   "desc_zh": "开源隐私优先无 cookie 网站分析：带收入归因和 MCP 服务器",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 3,
    "docs": 4,
-   "overall": 3.2,
+   "overall": 3.0,
    "badges": []
   }
  },
@@ -2477,7 +2482,7 @@
   "url": "https://github.com/spaceamoeba-t/tapq",
   "desc": "Multi-modal voice agent for your AI agents. Talk with Claude Code, Codex, and others by voice: answer their prompts, give instructions, ask …",
   "stars": 647,
-  "stars_prev": 646,
+  "stars_prev": 647,
   "lang": "Swift",
   "category": "tool",
   "tags": [
@@ -2487,10 +2492,10 @@
   "desc_zh": "给你 AI 智能体的多模态语音：用语音跟 Claude Code、Codex 对话",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 3,
    "docs": 5,
-   "overall": 3.4,
+   "overall": 3.1,
    "badges": [
     "📚文档完善"
    ]
@@ -2501,7 +2506,7 @@
   "url": "https://github.com/jzjzzzzzzz/agent-me",
   "desc": "Distill your knowledge, memories, and decisions into an open-source, inspectable AI Agent Twin.",
   "stars": 635,
-  "stars_prev": 634,
+  "stars_prev": 635,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -2511,10 +2516,10 @@
   "desc_zh": "把你的知识和记忆蒸馏成开源可审查的 AI 分身",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 5,
    "docs": 4,
-   "overall": 3.6,
+   "overall": 3.3,
    "badges": [
     "🛠️活跃维护"
    ]
@@ -2525,7 +2530,7 @@
   "url": "https://github.com/sv-number/mcp-server",
   "desc": "MCP server for AI agents that need a phone number: order a private number in 200+ countries, read the SMS verification code, hand it back. T…",
   "stars": 429,
-  "stars_prev": 428,
+  "stars_prev": 429,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -2535,13 +2540,12 @@
   "desc_zh": "给 AI 智能体的手机号 MCP 服务器：200+ 国家买隐私号、读短信验证码",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
-   "activity": 5,
+   "momentum": 2,
+   "activity": 4,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 3.3,
    "badges": [
-    "📚文档完善",
-    "🛠️活跃维护"
+    "📚文档完善"
    ]
   }
  },
@@ -2549,8 +2553,8 @@
   "name": "Likely7/Veyra-NRVideo",
   "url": "https://github.com/Likely7/Veyra-NRVideo",
   "desc": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, …",
-  "stars": 6953,
-  "stars_prev": 6908,
+  "stars": 7014,
+  "stars_prev": 6953,
   "lang": "C++",
   "category": "tool",
   "tags": [
@@ -2597,8 +2601,8 @@
   "name": "amitshekhariitbhu/ai-engineering-course",
   "url": "https://github.com/amitshekhariitbhu/ai-engineering-course",
   "desc": "AI Engineering Course - A free and complete AI Engineering Course to learn AI Engineering step by step - from Machine Learning, Neural Netwo…",
-  "stars": 819,
-  "stars_prev": 816,
+  "stars": 826,
+  "stars_prev": 819,
   "lang": "Markdown",
   "category": "tool",
   "tags": [
@@ -2622,8 +2626,8 @@
   "name": "vincentsch/explainroo",
   "url": "https://github.com/vincentsch/explainroo",
   "desc": "Explainer videos and product demos made by your AI agent. Free and open source: a local voice (Kokoro), word timing (Whisper) and a canvas r…",
-  "stars": 1599,
-  "stars_prev": 1591,
+  "stars": 1608,
+  "stars_prev": 1599,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -2671,8 +2675,8 @@
   "name": "DevnorsAI/devnors-data-mcp",
   "url": "https://github.com/DevnorsAI/devnors-data-mcp",
   "desc": "Devnors Data - MCP Server: MCP,Model Context Protocol,Claude,Cursor,WorkBuddy,接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Regi…",
-  "stars": 894,
-  "stars_prev": 890,
+  "stars": 897,
+  "stars_prev": 894,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -2715,7 +2719,7 @@
   "name": "sam70361/aora-bot",
   "url": "https://github.com/sam70361/aora-bot",
   "desc": "Aora Bot：代码绘制的网页角色引擎。71 个角色、16 种脸、44 种动画状态、三种画风，另有 7 个节日主题共 122 个角色。支持 React、Web Component 与头像接口。（原 Emotion Ball 表情馆）",
-  "stars": 708,
+  "stars": 714,
   "stars_prev": 708,
   "lang": "TypeScript",
   "category": "tool",
@@ -2726,10 +2730,10 @@
   "desc_zh": "Emotion Ball：面向 AI 助手的表情引擎，32 种纯 SVG 驱动表情，零资源",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 5,
    "docs": 4,
-   "overall": 3.3,
+   "overall": 3.6,
    "badges": [
     "🛠️活跃维护"
    ]
@@ -2762,7 +2766,7 @@
   "url": "https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia",
   "desc": "🔥🔥🔥AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型、智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vibe coding 大全、零基础学习路线，持续更新前沿 AI 开源项目，开发者一站…",
   "stars": 795,
-  "stars_prev": 794,
+  "stars_prev": 795,
   "lang": "TypeScript",
   "category": "skill",
   "tags": [
@@ -2772,10 +2776,10 @@
   "desc_zh": "全维度 AI 资源百科：大模型、智能体、RAG、MCP、Skills、教程，持续更新",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 5,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 3.5,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -2811,8 +2815,8 @@
   "name": "mrmps/classifier-dev",
   "url": "https://github.com/mrmps/classifier-dev",
   "desc": "Zero-shot text classification over plain HTTP — no API key, no account. One Cloudflare Worker, a CLI, and an MCP server. https://classifier.…",
-  "stars": 441,
-  "stars_prev": 440,
+  "stars": 442,
+  "stars_prev": 441,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -2823,11 +2827,12 @@
   "quality": {
    "popularity": 3,
    "momentum": 3,
-   "activity": 4,
+   "activity": 5,
    "docs": 5,
-   "overall": 3.6,
+   "overall": 3.8,
    "badges": [
-    "📚文档完善"
+    "📚文档完善",
+    "🛠️活跃维护"
    ]
   }
  },
@@ -2836,7 +2841,7 @@
   "url": "https://github.com/modelscope/ms-cookbook",
   "desc": "魔搭紫皮书｜ModelScope Cookbook：面向开发者的开源模型应用实战指南，覆盖模型选型、推理、微调、评测、RAG、Agent 与 AIGC，从跑通第一个模型到构建实际应用。",
   "stars": 553,
-  "stars_prev": 552,
+  "stars_prev": 553,
   "lang": "HTML",
   "category": "tool",
   "tags": [
@@ -2846,10 +2851,10 @@
   "desc_zh": "魔搭紫皮书：面向开发者的开源模型应用实战指南，中文",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 5,
    "docs": 4,
-   "overall": 3.6,
+   "overall": 3.3,
    "badges": [
     "🛠️活跃维护"
    ]
@@ -2881,9 +2886,9 @@
   "name": "Dominic789654/awesome-deepseek-harness",
   "url": "https://github.com/Dominic789654/awesome-deepseek-harness",
   "desc": "A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · …",
-  "stars": 456,
-  "stars_prev": 454,
-  "lang": "TypeScript",
+  "stars": 458,
+  "stars_prev": 456,
+  "lang": "Python",
   "category": "skill",
   "tags": [
    "image-video"
@@ -2906,8 +2911,8 @@
   "name": "Johnson-Durui/Companion-Space",
   "url": "https://github.com/Johnson-Durui/Companion-Space",
   "desc": "Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-T…",
-  "stars": 954,
-  "stars_prev": 953,
+  "stars": 997,
+  "stars_prev": 954,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -2917,11 +2922,12 @@
   "desc_zh": "本地优先的二次元陪伴学习应用",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 4,
    "activity": 5,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 4.0,
    "badges": [
+    "📈涨势好",
     "📚文档完善",
     "🛠️活跃维护"
    ]
@@ -2931,8 +2937,8 @@
   "name": "FuRongJun-1999/dsh-memory",
   "url": "https://github.com/FuRongJun-1999/dsh-memory",
   "desc": "灵枢 LINGSHU · 为 AI Agent 提供可追溯、可复核的本地长期记忆，建立可信的自我。以 Markdown 保存记忆，支持分层写入复核与带证据的召回，适配 DeepSeek Harness 和其他 MCP 宿主。",
-  "stars": 782,
-  "stars_prev": 778,
+  "stars": 783,
+  "stars_prev": 782,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -2955,8 +2961,8 @@
   "name": "zj-unicom-ai/UniEmployee",
   "url": "https://github.com/zj-unicom-ai/UniEmployee",
   "desc": "企业数字员工构建与运行平台，覆盖 Web 与桌面工作台、多平台 IM、OAuth/MCP 连接器与第三方 MCP 网关；支持知识检索、业务流程、数据分析、审批护栏和全链路观测。",
-  "stars": 961,
-  "stars_prev": 951,
+  "stars": 971,
+  "stars_prev": 961,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -2979,7 +2985,7 @@
   "name": "emir/AIKON",
   "url": "https://github.com/emir/AIKON",
   "desc": "A 2007 Nokia can't search Google anymore, so I gave it Claude, ChatGPT, Gemini and Grok. J2ME app for Nokia S40/S60 + tiny Go server.",
-  "stars": 397,
+  "stars": 398,
   "stars_prev": 397,
   "lang": "Java",
   "category": "tool",
@@ -2990,10 +2996,10 @@
   "desc_zh": "给 2007 年的诺基亚装上 Claude、ChatGPT、Gemini 和 Grok：J2ME 应用 + Go 小服务器",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 3,
    "docs": 5,
-   "overall": 3.1,
+   "overall": 3.4,
    "badges": [
     "📚文档完善"
    ]
@@ -3003,7 +3009,7 @@
   "name": "CyberSunil/LLMVault",
   "url": "https://github.com/CyberSunil/LLMVault",
   "desc": "An intentionally vulnerable OWASP LLM Top 10 training platform for AI Security, Prompt Injection, RAG Security, Agent Security, and GenAI pe…",
-  "stars": 375,
+  "stars": 376,
   "stars_prev": 375,
   "lang": "Python",
   "category": "tool",
@@ -3014,10 +3020,10 @@
   "desc_zh": "故意留漏洞的 OWASP LLM Top 10 训练平台：练 AI 安全、提示注入、RAG 安全",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 4,
    "docs": 5,
-   "overall": 3.3,
+   "overall": 3.6,
    "badges": [
     "📚文档完善"
    ]
@@ -3027,8 +3033,8 @@
   "name": "czg86389-hub/muse2api",
   "url": "https://github.com/czg86389-hub/muse2api",
   "desc": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
-  "stars": 1977,
-  "stars_prev": 1959,
+  "stars": 2014,
+  "stars_prev": 1977,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -3038,11 +3044,12 @@
   "desc_zh": "把 Muse 逆向封装成 OpenAI 兼容接口：对话、文生图、视频生成，多账号轮转",
   "quality": {
    "popularity": 4,
-   "momentum": 3,
+   "momentum": 4,
    "activity": 5,
    "docs": 3,
-   "overall": 3.8,
+   "overall": 4.0,
    "badges": [
+    "📈涨势好",
     "🛠️活跃维护"
    ]
   }
@@ -3052,7 +3059,7 @@
   "url": "https://github.com/JordyZomer/lemmalog",
   "desc": "A Datalog engine for LLM agent memory: stratified rules, provenance-tracked facts, incremental derivation, and an MCP server that lets your …",
   "stars": 356,
-  "stars_prev": 355,
+  "stars_prev": 356,
   "lang": "Rust",
   "category": "tool",
   "tags": [
@@ -3062,10 +3069,10 @@
   "desc_zh": "LLM 智能体记忆的 Datalog 引擎：分层规则、溯源事实，带 MCP 服务器",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 3,
    "docs": 5,
-   "overall": 3.4,
+   "overall": 3.1,
    "badges": [
     "📚文档完善"
    ]
@@ -3099,7 +3106,7 @@
   "name": "zorost/AI-Engineering-Lab",
   "url": "https://github.com/zorost/AI-Engineering-Lab",
   "desc": "A free, self-paced 24-week AI engineering course: Python, machine learning, LLMs, RAG, fine-tuning, agents and MCP, Azure and Vertex and Bed…",
-  "stars": 317,
+  "stars": 318,
   "stars_prev": 317,
   "lang": "Jupyter Notebook",
   "category": "tool",
@@ -3110,10 +3117,10 @@
   "desc_zh": "免费 24 周 AI 工程课程：Python、机器学习、LLM、RAG、智能体、MCP",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 2,
    "docs": 5,
-   "overall": 2.9,
+   "overall": 3.2,
    "badges": [
     "📚文档完善"
    ]
@@ -3123,8 +3130,8 @@
   "name": "fidetolabs/qanat",
   "url": "https://github.com/fidetolabs/qanat",
   "desc": "A data platform for investment research. Ingests financial data sources and computes point-in-time financial metrics for valuation and scree…",
-  "stars": 339,
-  "stars_prev": 337,
+  "stars": 340,
+  "stars_prev": 339,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -3160,10 +3167,12 @@
   "quality": {
    "popularity": 3,
    "momentum": 2,
-   "activity": 4,
+   "activity": 5,
    "docs": 4,
-   "overall": 3.1,
-   "badges": []
+   "overall": 3.3,
+   "badges": [
+    "🛠️活跃维护"
+   ]
   }
  },
  {
@@ -3195,7 +3204,7 @@
   "name": "arielshad/3d-asset-server",
   "url": "https://github.com/arielshad/3d-asset-server",
   "desc": "3d assets api and mcp",
-  "stars": 353,
+  "stars": 356,
   "stars_prev": 353,
   "lang": "TypeScript",
   "category": "tool",
@@ -3206,10 +3215,10 @@
   "desc_zh": "3D 资产 API 与 MCP 服务器",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 5,
    "docs": 1,
-   "overall": 2.8,
+   "overall": 3.0,
    "badges": [
     "🛠️活跃维护"
    ]
@@ -3219,7 +3228,7 @@
   "name": "Nomily-Ai/nomily-app",
   "url": "https://github.com/Nomily-Ai/nomily-app",
   "desc": "BYOK voice recording companion with ASR transcription, speaker diarization, AI summaries, and local ASR endpoint support.",
-  "stars": 1015,
+  "stars": 1016,
   "stars_prev": 1015,
   "lang": "-",
   "category": "tool",
@@ -3230,10 +3239,10 @@
   "desc_zh": "自带 Key 的语音记录伴侣：ASR 转写、说话人分离、AI 摘要",
   "quality": {
    "popularity": 4,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 4,
    "docs": 5,
-   "overall": 3.7,
+   "overall": 4.0,
    "badges": [
     "📚文档完善"
    ]
@@ -3244,7 +3253,7 @@
   "url": "https://github.com/AgentSwarms-fyi/agentswarms",
   "desc": "Unified Agentic AI and Data Platform",
   "stars": 313,
-  "stars_prev": 312,
+  "stars_prev": 313,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -3254,10 +3263,10 @@
   "desc_zh": "统一的智能体 AI 与数据平台",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 5,
    "docs": 3,
-   "overall": 3.4,
+   "overall": 3.1,
    "badges": [
     "🛠️活跃维护"
    ]
@@ -3279,11 +3288,12 @@
   "quality": {
    "popularity": 3,
    "momentum": 2,
-   "activity": 4,
+   "activity": 5,
    "docs": 5,
-   "overall": 3.3,
+   "overall": 3.5,
    "badges": [
-    "📚文档完善"
+    "📚文档完善",
+    "🛠️活跃维护"
    ]
   }
  },
@@ -3313,7 +3323,7 @@
   "name": "VoltAgent/official-mcp-servers",
   "url": "https://github.com/VoltAgent/official-mcp-servers",
   "desc": "A curated directory of 460+ official MCP servers from the companies behind the products. No unofficial forks, no abandoned projects.",
-  "stars": 435,
+  "stars": 436,
   "stars_prev": 435,
   "lang": "-",
   "category": "tool",
@@ -3324,10 +3334,10 @@
   "desc_zh": "280+ 官方 MCP 服务器目录：只收各产品官方出品，无第三方分叉、无弃坑",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 5,
    "docs": 5,
-   "overall": 3.5,
+   "overall": 3.8,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -3362,8 +3372,8 @@
   "name": "himovo/movo",
   "url": "https://github.com/himovo/movo",
   "desc": "Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser a…",
-  "stars": 822,
-  "stars_prev": 819,
+  "stars": 827,
+  "stars_prev": 822,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -3387,8 +3397,8 @@
   "name": "Aletheore/Aletheore",
   "url": "https://github.com/Aletheore/Aletheore",
   "desc": "Open source (AGPL-3.0) evidence-grounded repository audit CLI - deterministic scanner, MCP server, live dashboard, and a GitHub Action that …",
-  "stars": 764,
-  "stars_prev": 762,
+  "stars": 763,
+  "stars_prev": 764,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -3398,10 +3408,10 @@
   "desc_zh": "证据驱动的仓库审计 CLI：确定性扫描器、MCP 服务器、实时看板，PR 自动发 diff 报告",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 1,
    "activity": 5,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 3.3,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -3437,7 +3447,7 @@
   "url": "https://github.com/SodaMem/SodaMem",
   "desc": "Agentic memory infra for AI agents",
   "stars": 204,
-  "stars_prev": 203,
+  "stars_prev": 204,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -3447,10 +3457,10 @@
   "desc_zh": "AI 智能体的记忆基础设施",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 2,
    "docs": 3,
-   "overall": 2.8,
+   "overall": 2.5,
    "badges": []
   }
  },
@@ -3459,7 +3469,7 @@
   "url": "https://github.com/AashishH15/Lexicon",
   "desc": "The free open source offline writing assistant assist with grammar, rewriting & tone entirely on your machine.",
   "stars": 244,
-  "stars_prev": 243,
+  "stars_prev": 244,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -3469,10 +3479,10 @@
   "desc_zh": "免费开源离线写作助手：语法、改写、语气，全在本地",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 5,
    "docs": 4,
-   "overall": 3.6,
+   "overall": 3.3,
    "badges": [
     "🛠️活跃维护"
    ]
@@ -3506,8 +3516,8 @@
   "name": "rasonyang/ai-native-callcenter",
   "url": "https://github.com/rasonyang/ai-native-callcenter",
   "desc": "Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without d…",
-  "stars": 922,
-  "stars_prev": 909,
+  "stars": 947,
+  "stars_prev": 922,
   "lang": "Go",
   "category": "tool",
   "tags": [
@@ -3517,11 +3527,12 @@
   "desc_zh": "自托管 API 优先的 AI 呼叫中心：实时语音机器人接所有来电，真人无缝接管，REST + SSE API",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 4,
    "activity": 5,
    "docs": 5,
-   "overall": 3.8,
+   "overall": 4.0,
    "badges": [
+    "📈涨势好",
     "📚文档完善",
     "🛠️活跃维护"
    ]
@@ -3531,7 +3542,7 @@
   "name": "Cuongyd196/auto-compare-video",
   "url": "https://github.com/Cuongyd196/auto-compare-video",
   "desc": "🎬 Tạo video \"so sánh kiến thức\" ngắn tự động — HyperFrames + AI voice, 1 template nhiều chủ đề.",
-  "stars": 231,
+  "stars": 232,
   "stars_prev": 231,
   "lang": "HTML",
   "category": "tool",
@@ -3542,10 +3553,10 @@
   "desc_zh": "自动生成知识对比短视频：HyperFrames + AI 配音，一套模板多个主题（越南语）",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 3,
    "docs": 4,
-   "overall": 3.0,
+   "overall": 3.2,
    "badges": []
   }
  },
@@ -3553,7 +3564,7 @@
   "name": "kasturibuilds/generative-loaders",
   "url": "https://github.com/kasturibuilds/generative-loaders",
   "desc": "Accessible React loading states for generative interfaces: streamed text, inline activity, and image generation.",
-  "stars": 247,
+  "stars": 248,
   "stars_prev": 247,
   "lang": "TypeScript",
   "category": "tool",
@@ -3564,10 +3575,10 @@
   "desc_zh": "生成式界面的无障碍 React 加载状态：流式文本、内联活动、图像生成",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 4,
    "docs": 4,
-   "overall": 3.1,
+   "overall": 3.4,
    "badges": []
   }
  },
@@ -3621,7 +3632,7 @@
   "name": "zeroa234/ryza-ai-revive",
   "url": "https://github.com/zeroa234/ryza-ai-revive",
   "desc": "Ryza AI companion. Bring your own LLM/TTS. 莱莎 AI 陪伴，自填大模型与语音。",
-  "stars": 224,
+  "stars": 225,
   "stars_prev": 224,
   "lang": "JavaScript",
   "category": "tool",
@@ -3632,10 +3643,10 @@
   "desc_zh": "莱莎 AI 陪伴：自填大模型与语音",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 3,
    "docs": 4,
-   "overall": 3.0,
+   "overall": 3.2,
    "badges": []
   }
  },
@@ -3665,8 +3676,8 @@
   "name": "sirioberati/Genjustsu-Open-Source-Workflow",
   "url": "https://github.com/sirioberati/Genjustsu-Open-Source-Workflow",
   "desc": "Open-source AI video replacement workflow by TEIN. Combine depth maps, SAM segmentation, face meshes, and audio processing to replace charac…",
-  "stars": 1745,
-  "stars_prev": 1742,
+  "stars": 1748,
+  "stars_prev": 1745,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -3687,8 +3698,8 @@
   "name": "morluto/rea",
   "url": "https://github.com/morluto/rea",
   "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://…",
-  "stars": 491659,
-  "stars_prev": 490669,
+  "stars": 493020,
+  "stars_prev": 491659,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -3714,8 +3725,8 @@
   "name": "mrsarac/ff-tracking",
   "url": "https://github.com/mrsarac/ff-tracking",
   "desc": "A virtual camera films an AI agent's screen while a tracker locks onto every glyph. Two fframes passes, one SkSL shader, all sound synthesiz…",
-  "stars": 665,
-  "stars_prev": 664,
+  "stars": 667,
+  "stars_prev": 665,
   "lang": "Rust",
   "category": "tool",
   "tags": [
@@ -3739,7 +3750,7 @@
   "url": "https://github.com/rociiu/talorys",
   "desc": "Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx cr…",
   "stars": 1503,
-  "stars_prev": 1501,
+  "stars_prev": 1503,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -3748,10 +3759,10 @@
   "first_seen": "2026-10-11",
   "quality": {
    "popularity": 4,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 5,
    "docs": 5,
-   "overall": 4.2,
+   "overall": 3.9,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -3763,7 +3774,7 @@
   "name": "finnvoor/PiDurableKit",
   "url": "https://github.com/finnvoor/PiDurableKit",
   "desc": "Durable AI agents for Apple platforms: pi-durable on JavaScriptCore with a Swift API",
-  "stars": 308,
+  "stars": 309,
   "stars_prev": 308,
   "lang": "Swift",
   "category": "tool",
@@ -3773,10 +3784,10 @@
   "first_seen": "2026-10-09",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 3,
    "docs": 2,
-   "overall": 2.5,
+   "overall": 2.8,
    "badges": []
   },
   "desc_zh": "面向苹果平台的持久化 AI 智能体：在 JavaScriptCore 上运行 pi-durable，提供 Swift API。"
@@ -3785,8 +3796,8 @@
   "name": "zhouwei713/luobo-ppt",
   "url": "https://github.com/zhouwei713/luobo-ppt",
   "desc": "生成和美化可编辑原生 PPT 的 Agent Skill",
-  "stars": 548,
-  "stars_prev": 547,
+  "stars": 550,
+  "stars_prev": 548,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -3807,8 +3818,8 @@
   "name": "Pal-AI-Lab/Cortico",
   "url": "https://github.com/Pal-AI-Lab/Cortico",
   "desc": "Event-stream AI Agent framework for building your persona bot 🍊",
-  "stars": 391,
-  "stars_prev": 390,
+  "stars": 392,
+  "stars_prev": 391,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -3831,8 +3842,8 @@
   "name": "Akshayykadam/PixelBoard",
   "url": "https://github.com/Akshayykadam/PixelBoard",
   "desc": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
-  "stars": 2018,
-  "stars_prev": 1996,
+  "stars": 2037,
+  "stars_prev": 2018,
   "lang": "Kotlin",
   "category": "tool",
   "tags": [
@@ -3841,12 +3852,11 @@
   "first_seen": "2026-10-09",
   "quality": {
    "popularity": 4,
-   "momentum": 4,
+   "momentum": 3,
    "activity": 5,
    "docs": 4,
-   "overall": 4.2,
+   "overall": 4.0,
    "badges": [
-    "📈涨势好",
     "🛠️活跃维护"
    ]
   },
@@ -3856,8 +3866,8 @@
   "name": "morluto/awesome-reverse-engineering",
   "url": "https://github.com/morluto/awesome-reverse-engineering",
   "desc": "Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.",
-  "stars": 2484,
-  "stars_prev": 2475,
+  "stars": 2490,
+  "stars_prev": 2484,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -3880,8 +3890,8 @@
   "name": "liyupi/ai-promo-video-maker",
   "url": "https://github.com/liyupi/ai-promo-video-maker",
   "desc": "一句话让 AI 帮你做产品宣传片！把产品名或网址告诉 Cursor、Claude Code、Codex 等 AI 编程工具，它会自己调研产品、画出多种风格样图让你挑选、截取 4K 真实页面、按音乐节拍卡点剪辑、生成 AI 旁白并逐句转写校验、自动审图，最后交付一支 4K 商业宣传…",
-  "stars": 530,
-  "stars_prev": 528,
+  "stars": 531,
+  "stars_prev": 530,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -3926,8 +3936,8 @@
   "name": "juliobsz/skills",
   "url": "https://github.com/juliobsz/skills",
   "desc": "An agent skill that builds award-caliber websites from one line",
-  "stars": 1823,
-  "stars_prev": 1799,
+  "stars": 1857,
+  "stars_prev": 1823,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -3951,8 +3961,8 @@
   "name": "Arekejoker/qwen21-nsfw-pose-skill",
   "url": "https://github.com/Arekejoker/qwen21-nsfw-pose-skill",
   "desc": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 288 组在线姿势参考 + 12 库角色参考（5,703 条，按需下载）",
-  "stars": 5303,
-  "stars_prev": 5265,
+  "stars": 5386,
+  "stars_prev": 5303,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -3977,8 +3987,8 @@
   "name": "beiyege-01/dsh-voice-ai-girlfriend",
   "url": "https://github.com/beiyege-01/dsh-voice-ai-girlfriend",
   "desc": "语音 AI 女友（Voice AI girlfriend for DeepSeek Harness）：Whisper 语音输入 + Qwen3-TTS 声音克隆 + 句子级流式朗读 + 数字人动画窗。插话/排队双模式，说话即打断。",
-  "stars": 1130,
-  "stars_prev": 1127,
+  "stars": 1137,
+  "stars_prev": 1130,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -3999,8 +4009,8 @@
   "name": "aicodeking/leanrea",
   "url": "https://github.com/aicodeking/leanrea",
   "desc": "One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper.",
-  "stars": 5398,
-  "stars_prev": 5386,
+  "stars": 5422,
+  "stars_prev": 5398,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -4009,11 +4019,12 @@
   "first_seen": "2026-10-18",
   "quality": {
    "popularity": 5,
-   "momentum": 3,
+   "momentum": 4,
    "activity": 3,
    "docs": 3,
-   "overall": 3.7,
+   "overall": 4.0,
    "badges": [
+    "📈涨势好",
     "🏆热门"
    ]
   },
@@ -4023,8 +4034,8 @@
   "name": "sobranie2406/modureader",
   "url": "https://github.com/sobranie2406/modureader",
   "desc": "An open-source, cross-platform ebook and PDF reader.",
-  "stars": 670,
-  "stars_prev": 652,
+  "stars": 683,
+  "stars_prev": 670,
   "lang": "Dart",
   "category": "tool",
   "tags": [
@@ -4047,8 +4058,8 @@
   "name": "memoket/memoket-kite",
   "url": "https://github.com/memoket/memoket-kite",
   "desc": "An open-source, vector-free long-term memory engine for AI agents, achieving SOTA on LoCoMo and LongMemEval with significantly less context.",
-  "stars": 239,
-  "stars_prev": 238,
+  "stars": 241,
+  "stars_prev": 239,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -4072,8 +4083,8 @@
   "name": "SupercmoHQ/superCMO-skills",
   "url": "https://github.com/SupercmoHQ/superCMO-skills",
   "desc": "Open-source skills that empower any AI agent (Claude, Cursor, Hermes, etc.) to generate end-to-end marketing campaigns - UGC videos, ad vide…",
-  "stars": 357,
-  "stars_prev": 354,
+  "stars": 360,
+  "stars_prev": 357,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -4096,7 +4107,7 @@
   "name": "ThinkWatchProject/ThinkWatch-Lite",
   "url": "https://github.com/ThinkWatchProject/ThinkWatch-Lite",
   "desc": "Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API k…",
-  "stars": 1001,
+  "stars": 1000,
   "stars_prev": 1001,
   "lang": "TypeScript",
   "category": "tool",
@@ -4106,10 +4117,10 @@
   "first_seen": "2026-10-09",
   "quality": {
    "popularity": 4,
-   "momentum": 2,
+   "momentum": 1,
    "activity": 5,
    "docs": 5,
-   "overall": 3.9,
+   "overall": 3.6,
    "badges": [
     "📚文档完善",
     "🛠️活跃维护"
@@ -4121,8 +4132,8 @@
   "name": "DenisSergeevitch/ex-ussr-kinship-research",
   "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
   "desc": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across …",
-  "stars": 3022,
-  "stars_prev": 3010,
+  "stars": 3037,
+  "stars_prev": 3022,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -4146,8 +4157,8 @@
   "name": "edenfunf/reelmimic",
   "url": "https://github.com/edenfunf/reelmimic",
   "desc": "Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex agents rebuild its paci…",
-  "stars": 2073,
-  "stars_prev": 2061,
+  "stars": 2082,
+  "stars_prev": 2073,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -4170,8 +4181,8 @@
   "name": "OneMoh/html-explainer",
   "url": "https://github.com/OneMoh/html-explainer",
   "desc": "把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。",
-  "stars": 342,
-  "stars_prev": 338,
+  "stars": 346,
+  "stars_prev": 342,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -4192,8 +4203,8 @@
   "name": "andyhuo520/digital-human-koubo",
   "url": "https://github.com/andyhuo520/digital-human-koubo",
   "desc": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agen…",
-  "stars": 2321,
-  "stars_prev": 2314,
+  "stars": 2324,
+  "stars_prev": 2321,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -4214,7 +4225,7 @@
   "name": "blakeandersonw/ai-app-playbook",
   "url": "https://github.com/blakeandersonw/ai-app-playbook",
   "desc": "How to build useful, profitable apps in 2026. Clone it and point your coding agent at AGENTS.md.",
-  "stars": 668,
+  "stars": 669,
   "stars_prev": 668,
   "lang": "TypeScript",
   "category": "tool",
@@ -4224,10 +4235,10 @@
   "first_seen": "2026-10-27",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 3,
    "docs": 2,
-   "overall": 2.5,
+   "overall": 2.8,
    "badges": []
   },
   "desc_zh": "2026 年如何做出有用且能赚钱的 App：克隆后让你的编程智能体按 AGENTS.md 开工。"
@@ -4236,8 +4247,8 @@
   "name": "patch-gg/pixelfx",
   "url": "https://github.com/patch-gg/pixelfx",
   "desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
-  "stars": 11627,
-  "stars_prev": 11413,
+  "stars": 11832,
+  "stars_prev": 11627,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -4261,8 +4272,8 @@
   "name": "Pluviobyte/douyin-comments",
   "url": "https://github.com/Pluviobyte/douyin-comments",
   "desc": "Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions, plus a soc…",
-  "stars": 584,
-  "stars_prev": 582,
+  "stars": 586,
+  "stars_prev": 584,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -4285,8 +4296,8 @@
   "name": "caru-ini/stack-diagram",
   "url": "https://github.com/caru-ini/stack-diagram",
   "desc": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
-  "stars": 3151,
-  "stars_prev": 3137,
+  "stars": 3160,
+  "stars_prev": 3151,
   "lang": "TypeScript",
   "category": "skill",
   "tags": [
@@ -4307,8 +4318,8 @@
   "name": "KKKKhazix/agent-autoloop",
   "url": "https://github.com/KKKKhazix/agent-autoloop",
   "desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-  "stars": 7192,
-  "stars_prev": 7157,
+  "stars": 7251,
+  "stars_prev": 7192,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -4333,8 +4344,8 @@
   "name": "JosssphZhou/poki",
   "url": "https://github.com/JosssphZhou/poki",
   "desc": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real a…",
-  "stars": 2483,
-  "stars_prev": 2476,
+  "stars": 2504,
+  "stars_prev": 2483,
   "lang": "Swift",
   "category": "tool",
   "tags": [
@@ -4343,11 +4354,12 @@
   "first_seen": "2026-11-06",
   "quality": {
    "popularity": 4,
-   "momentum": 3,
+   "momentum": 4,
    "activity": 5,
    "docs": 5,
-   "overall": 4.2,
+   "overall": 4.4,
    "badges": [
+    "📈涨势好",
     "📚文档完善",
     "🛠️活跃维护"
    ]
@@ -5096,8 +5108,8 @@
   "name": "boringmarketer/boring-marketing-skills",
   "url": "https://github.com/boringmarketer/boring-marketing-skills",
   "desc": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-bu…",
-  "stars": 993,
-  "stars_prev": 983,
+  "stars": 1007,
+  "stars_prev": 993,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -5105,11 +5117,11 @@
   ],
   "first_seen": "2026-11-17",
   "quality": {
-   "popularity": 3,
+   "popularity": 4,
    "momentum": 3,
    "activity": 4,
    "docs": 5,
-   "overall": 3.6,
+   "overall": 4.0,
    "badges": [
     "🆕新锐",
     "📚文档完善"
@@ -5147,8 +5159,8 @@
   "name": "sybil-solutions/inference-optimisation-skill",
   "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
   "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantiz…",
-  "stars": 3265,
-  "stars_prev": 3253,
+  "stars": 3289,
+  "stars_prev": 3265,
   "lang": "Python",
   "category": "skill",
   "tags": [
@@ -5157,11 +5169,12 @@
   "first_seen": "2026-11-17",
   "quality": {
    "popularity": 4,
-   "momentum": 3,
+   "momentum": 4,
    "activity": 5,
    "docs": 5,
-   "overall": 4.2,
+   "overall": 4.4,
    "badges": [
+    "📈涨势好",
     "🆕新锐",
     "📚文档完善",
     "🛠️活跃维护"
@@ -5174,7 +5187,7 @@
   "url": "https://github.com/dickpy/dsh-imagegen",
   "desc": "DSH (DeepSeek Harness) Web GUI AI image generation plugin: text-to-image & image-to-image via OpenAI-compatible endpoints (gpt-image-2), wit…",
   "stars": 223,
-  "stars_prev": 221,
+  "stars_prev": 223,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -5183,10 +5196,10 @@
   "first_seen": "2026-10-09",
   "quality": {
    "popularity": 3,
-   "momentum": 3,
+   "momentum": 2,
    "activity": 5,
    "docs": 3,
-   "overall": 3.4,
+   "overall": 3.1,
    "badges": [
     "🛠️活跃维护"
    ]
@@ -5224,7 +5237,7 @@
   "name": "MoritzPindorek/Five-Laws-of-AI-Agents",
   "url": "https://github.com/MoritzPindorek/Five-Laws-of-AI-Agents",
   "desc": "Independent philosophical research on the Five Laws of AI Agents, delegated authority, non-entitlement and corrigibility. Zenodo DOI: 10.528…",
-  "stars": 304,
+  "stars": 305,
   "stars_prev": 304,
   "lang": "HTML",
   "category": "tool",
@@ -5234,10 +5247,10 @@
   "first_seen": "2026-11-22",
   "quality": {
    "popularity": 3,
-   "momentum": 2,
+   "momentum": 3,
    "activity": 4,
    "docs": 3,
-   "overall": 2.9,
+   "overall": 3.2,
    "badges": [
     "🆕新锐"
    ]
@@ -5248,8 +5261,8 @@
   "name": "EL4CTEO/fast-anything",
   "url": "https://github.com/EL4CTEO/fast-anything",
   "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the…",
-  "stars": 6850,
-  "stars_prev": 6691,
+  "stars": 6993,
+  "stars_prev": 6850,
   "lang": "Rust",
   "category": "tool",
   "tags": [
@@ -5276,8 +5289,8 @@
   "name": "w01fb0ss/PiBot",
   "url": "https://github.com/w01fb0ss/PiBot",
   "desc": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even f…",
-  "stars": 866,
-  "stars_prev": 860,
+  "stars": 885,
+  "stars_prev": 866,
   "lang": "TypeScript",
   "category": "tool",
   "tags": [
@@ -5302,8 +5315,8 @@
   "name": "Moh4696/inkworks-skill",
   "url": "https://github.com/Moh4696/inkworks-skill",
   "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-  "stars": 892,
-  "stars_prev": 882,
+  "stars": 910,
+  "stars_prev": 892,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -5326,8 +5339,8 @@
   "name": "gary23w/f-ck_data_brokers",
   "url": "https://github.com/gary23w/f-ck_data_brokers",
   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-  "stars": 4856,
-  "stars_prev": 4719,
+  "stars": 4981,
+  "stars_prev": 4856,
   "lang": "Python",
   "category": "tool",
   "tags": [
@@ -5353,8 +5366,8 @@
   "name": "Anil-matcha/Seedance-3-API",
   "url": "https://github.com/Anil-matcha/Seedance-3-API",
   "desc": "Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI",
-  "stars": 2150,
-  "stars_prev": 2149,
+  "stars": 2151,
+  "stars_prev": 2150,
   "lang": "-",
   "category": "tool",
   "tags": [
@@ -5364,12 +5377,11 @@
   "quality": {
    "popularity": 4,
    "momentum": 3,
-   "activity": 5,
+   "activity": 4,
    "docs": 5,
-   "overall": 4.2,
+   "overall": 4.0,
    "badges": [
-    "📚文档完善",
-    "🛠️活跃维护"
+    "📚文档完善"
    ]
   },
   "desc_zh": ""
@@ -5378,8 +5390,8 @@
   "name": "matheusmongarde/zapflow",
   "url": "https://github.com/matheusmongarde/zapflow",
   "desc": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu …",
-  "stars": 410,
-  "stars_prev": 389,
+  "stars": 439,
+  "stars_prev": 410,
   "lang": "JavaScript",
   "category": "tool",
   "tags": [
@@ -5404,22 +5416,23 @@
  {
   "name": "sarvarbekabdupattoyev/dictator-win",
   "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-  "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-  "stars": 757,
-  "stars_prev": 759,
+  "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore De…",
+  "stars": 818,
+  "stars_prev": 757,
   "lang": "Python",
   "category": "tool",
   "tags": [
-   "agent"
+   "devtools"
   ],
   "first_seen": "2026-12-04",
   "quality": {
    "popularity": 3,
-   "momentum": 1,
+   "momentum": 4,
    "activity": 5,
    "docs": 5,
-   "overall": 3.3,
+   "overall": 4.0,
    "badges": [
+    "📈涨势好",
     "🆕新锐",
     "📚文档完善",
     "🛠️活跃维护"
@@ -5431,8 +5444,8 @@
   "name": "AvalancheTurkey/Claude-BugHunter-Lite",
   "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
   "desc": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with of…",
-  "stars": 207,
-  "stars_prev": 209,
+  "stars": 205,
+  "stars_prev": 207,
   "lang": "-",
   "category": "skill",
   "tags": [
@@ -5484,8 +5497,8 @@
   "name": "xikhar/pixelcore",
   "url": "https://github.com/xikhar/pixelcore",
   "desc": "An Agent Skill for making pixel art games and animations",
-  "stars": 1041,
-  "stars_prev": 439,
+  "stars": 1683,
+  "stars_prev": 1041,
   "lang": "JavaScript",
   "category": "skill",
   "tags": [
@@ -5501,6 +5514,107 @@
    "badges": [
     "🔥爆火",
     "🆕新锐",
+    "🛠️活跃维护"
+   ]
+  },
+  "desc_zh": ""
+ },
+ {
+  "name": "machina-exm/film-studio-skills",
+  "url": "https://github.com/machina-exm/film-studio-skills",
+  "desc": "7 installable agent skills that run the pipeline behind $2M AI video productions — script to locked, generation-ready shot prompts. Claude C…",
+  "stars": 200,
+  "stars_prev": 200,
+  "lang": "-",
+  "category": "skill",
+  "tags": [
+   "image-video"
+  ],
+  "first_seen": "2026-10-09",
+  "quality": {
+   "popularity": 3,
+   "momentum": 2,
+   "activity": 2,
+   "docs": 5,
+   "overall": 2.9,
+   "badges": [
+    "📚文档完善"
+   ]
+  },
+  "desc_zh": ""
+ },
+ {
+  "name": "sai2fast/zword",
+  "url": "https://github.com/sai2fast/zword",
+  "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+  "stars": 713,
+  "stars_prev": 712,
+  "lang": "Rust",
+  "category": "tool",
+  "tags": [
+   "agent"
+  ],
+  "first_seen": "2026-12-08",
+  "quality": {
+   "popularity": 3,
+   "momentum": 3,
+   "activity": 5,
+   "docs": 3,
+   "overall": 3.4,
+   "badges": [
+    "🆕新锐",
+    "🛠️活跃维护"
+   ]
+  },
+  "desc_zh": ""
+ },
+ {
+  "name": "liebridunin1973/meshmuse",
+  "url": "https://github.com/liebridunin1973/meshmuse",
+  "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e…",
+  "stars": 637,
+  "stars_prev": 637,
+  "lang": "-",
+  "category": "tool",
+  "tags": [
+   "devtools"
+  ],
+  "first_seen": "2026-12-08",
+  "quality": {
+   "popularity": 3,
+   "momentum": 2,
+   "activity": 5,
+   "docs": 5,
+   "overall": 3.5,
+   "badges": [
+    "🆕新锐",
+    "📚文档完善",
+    "🛠️活跃维护"
+   ]
+  },
+  "desc_zh": ""
+ },
+ {
+  "name": "chengqing198-lang/paper-ai-detector",
+  "url": "https://github.com/chengqing198-lang/paper-ai-detector",
+  "desc": "HoloCadence-1D · Paper AI Detector (v2.1.0): Content-lexicon-blind 1D symbolic-spectral paper AI detector, mirror-reflected paragraph-adapti…",
+  "stars": 213,
+  "stars_prev": 213,
+  "lang": "Python",
+  "category": "tool",
+  "tags": [
+   "other"
+  ],
+  "first_seen": "2026-12-08",
+  "quality": {
+   "popularity": 3,
+   "momentum": 2,
+   "activity": 5,
+   "docs": 5,
+   "overall": 3.5,
+   "badges": [
+    "🆕新锐",
+    "📚文档完善",
     "🛠️活跃维护"
    ]
   },
