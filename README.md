@@ -44,39 +44,40 @@ Daily auto-collection of **highly-rated AI tools** and **AI skills**.
 
 | # | Project | ⭐ |
 |---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 493020 |
-| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32790 |
-| 3 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 25978 |
-| 4 | [lexmount/moli](https://github.com/lexmount/moli) | 24988 |
-| 5 | [google/artemis](https://github.com/google/artemis) | 18506 |
-| 6 | [yc-software/qm](https://github.com/yc-software/qm) | 16519 |
-| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 14887 |
-| 8 | [trycompai/crm](https://github.com/trycompai/crm) | 12396 |
-| 9 | [makecindy/cindy](https://github.com/makecindy/cindy) | 11092 |
-| 10 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 11047 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 494130 |
+| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32909 |
+| 3 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 26099 |
+| 4 | [lexmount/moli](https://github.com/lexmount/moli) | 25015 |
+| 5 | [google/artemis](https://github.com/google/artemis) | 18741 |
+| 6 | [yc-software/qm](https://github.com/yc-software/qm) | 16558 |
+| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 14944 |
+| 8 | [trycompai/crm](https://github.com/trycompai/crm) | 12401 |
+| 9 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 11131 |
+| 10 | [makecindy/cindy](https://github.com/makecindy/cindy) | 11124 |
 
 ### 🧩 Top AI Skills
 
 | # | Project | ⭐ |
 |---|---|---|
-| 1 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 26906 |
-| 2 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 25759 |
-| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13471 |
-| 4 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 11832 |
-| 5 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 11818 |
-| 6 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 11759 |
-| 7 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 10100 |
-| 8 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 9459 |
-| 9 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 8853 |
-| 10 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 8322 |
+| 1 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 27304 |
+| 2 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 25980 |
+| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13676 |
+| 4 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 11977 |
+| 5 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 11880 |
+| 6 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 11764 |
+| 7 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 10317 |
+| 8 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 10114 |
+| 9 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 8931 |
+| 10 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 8362 |
 
 ## 📰 Latest Digest
 
-> ### [**2026-12-08**](daily/2026-12-08.en.md)
+> ### [**2026-12-09**](daily/2026-12-09.en.md)
 
 <details>
 <summary><b>📚 Archive</b></summary>
 
+- [2026-12-09](daily/2026-12-09.md)
 - [2026-12-08](daily/2026-12-08.md)
 - [2026-12-07](daily/2026-12-07.md)
 - [2026-12-06](daily/2026-12-06.md)
@@ -136,7 +137,6 @@ Daily auto-collection of **highly-rated AI tools** and **AI skills**.
 - [2026-10-12](daily/2026-10-12.md)
 - [2026-10-11](daily/2026-10-11.md)
 - [2026-10-10](daily/2026-10-10.md)
-- [2026-10-09](daily/2026-10-09.md)
 
 </details>
 
