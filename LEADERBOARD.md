@@ -1,7 +1,7 @@
 # 🏆 Leaderboard · 排行榜
 
 > Ranked by GitHub stars, updated daily. 按 GitHub star 数排名，每日更新。
-> Last updated · 更新时间：2026-12-09
+> Last updated · 更新时间：2026-12-10
 
 > 🌟 **评分说明**：综合分 = 热度 35% + 涨势 25% + 活跃度 20% + 文档 20%，★ 为综合分四舍五入。
 > 徽章：🔥爆火（涨势拉满） 📈涨势好 🏆热门（star 过 5000） 🆕新锐（30 天内新项目且有热度） 📚文档完善 🛠️活跃维护（7 天内有提交）
@@ -12,123 +12,123 @@
 
 | # | Project 项目 | ⭐ Stars | 📈 24h 涨幅 |
 |---|---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 494130 | +1110 |
-| 2 | [sai2fast/zword](https://github.com/sai2fast/zword) | 1579 | +866 |
-| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 10317 | +858 |
-| 4 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 2112 | +429 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 495310 | +1180 |
+| 2 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | 1424 | +588 |
+| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 10784 | +467 |
+| 4 | [sai2fast/zword](https://github.com/sai2fast/zword) | 2003 | +424 |
 | 5 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 1580 | +411 |
-| 6 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 27304 | +398 |
+| 6 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 27685 | +381 |
 | 7 | [mcncarl/jianying-headless](https://github.com/mcncarl/jianying-headless) | 3925 | +349 |
-| 8 | [google/artemis](https://github.com/google/artemis) | 18741 | +235 |
-| 9 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 25980 | +221 |
-| 10 | [ShawnPana/phone-harness](https://github.com/ShawnPana/phone-harness) | 7072 | +208 |
+| 8 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 26234 | +254 |
+| 9 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | 2345 | +233 |
+| 10 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13903 | +227 |
 
 ## 🛠️ AI Tools · AI 工具
 
 | # | Project 项目 | ⭐ Stars | 🌟 评分 | Language 语言 | First seen 首次收录 |
 |---|---|---|---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) — 让 AI 智能体逆向分析一切：从应用行为深入到原生二进制文件。 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 494130 | ★★★★★ | TypeScript | 2026-10-10 |
-| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) — 用 AI 智能体克隆任何爆款视频：不止脚本，整套流程——换脸、换台词、换 B-roll，一次出 100 个变体 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 32909 | ★★★★★ | TypeScript | 2026-10-09 |
-| 3 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) — 自托管健身与体重记录：计划训练、记组数（超级组/热身/有氧）、看肌肉训练与疲劳状态 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 26099 | ★★★★★ | JavaScript | 2026-10-09 |
-| 4 | [lexmount/moli](https://github.com/lexmount/moli) — 给 AI 智能体用的最佳无头浏览器：轻量、快速、高兼容，Rust 编写 📈涨势好 🏆热门 🛠️活跃维护 | 25015 | ★★★★☆ | Rust | 2026-10-09 |
-| 5 | [google/artemis](https://github.com/google/artemis) — 把自然语言指令变成可靠的安卓自动化：端到端流程、日志抓取、系统集成 🔥爆火 🏆热门 📚文档完善 | 18741 | ★★★★★ | Python | 2026-10-09 |
-| 6 | [yc-software/qm](https://github.com/yc-software/qm) — 多人协作的 Agent 工作台 📈涨势好 🏆热门 🛠️活跃维护 | 16558 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) — 开源 AI 同事，每个配一台自己的电脑：浏览器、文件、工具，所有动作先决策后执行 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 14944 | ★★★★★ | TypeScript | 2026-10-09 |
-| 8 | [trycompai/crm](https://github.com/trycompai/crm) — 为 AI 智能体设计的开源 CRM，Agent 优先 🏆热门 | 12401 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 9 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) — 让 AI 编程智能体过滤掉平庸的 AI 生成 UI、文案和代码的规则集 📈涨势好 🏆热门 🛠️活跃维护 | 11131 | ★★★★☆ | Python | 2026-10-09 |
-| 10 | [makecindy/cindy](https://github.com/makecindy/cindy) — 想到就能做到：开源、开箱即用的 AI 智能体 📈涨势好 🏆热门 🛠️活跃维护 | 11124 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 11 | [zai-org/ZCode](https://github.com/zai-org/ZCode) — Z.ai 的编程智能体框架：强大、智能、可扩展 🏆热门 🛠️活跃维护 | 9123 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 12 | [deeplethe/utopia](https://github.com/deeplethe/utopia) — 全球首个开源企业级世界模型 🏆热门 🛠️活跃维护 | 9046 | ★★★★☆ | Rust | 2026-10-09 |
-| 13 | [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) — Mac 刘海屏和 iPhone 上的小伙伴：盯着你的 AI 编程智能体（Claude Code、Codex、Cursor、Gemini CLI 等）的状态 🏆热门 📚文档完善 🛠️活跃维护 | 7625 | ★★★★☆ | Swift | 2026-10-09 |
-| 14 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) — 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 📈涨势好 🏆热门 🛠️活跃维护 | 7287 | ★★★★☆ | TypeScript | 2026-11-04 |
-| 15 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the… 🔥爆火 🏆热门 🆕新锐 📚文档完善 🛠️活跃维护 | 7102 | ★★★★★ | Rust | 2026-11-22 |
-| 16 | [ShawnPana/phone-harness](https://github.com/ShawnPana/phone-harness) — 让你的智能体操控你的手机 🔥爆火 🏆热门 🛠️活跃维护 | 7072 | ★★★★★ | Python | 2026-10-09 |
-| 17 | [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) — Windows 视频播放与采集增强工具：DLSS 5 超分，实时预览 📈涨势好 🏆热门 🛠️活跃维护 | 7051 | ★★★★☆ | C++ | 2026-10-09 |
-| 18 | [aicodeking/leanrea](https://github.com/aicodeking/leanrea) — 仅 8KB 的 skill，用于替代 REA（Reverse Engineer Anything）：纯 CLI 工具，无需 MCP。实测快 38%、成本低 35%。 🏆热门 | 5437 | ★★★★☆ | Python | 2026-10-18 |
-| 19 | [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel) — 开源 AI 社媒智能体：发现趋势、创作内容、全平台发布，学习小红书抖音打法 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 5301 | ★★★★★ | Python | 2026-10-09 |
-| 20 | [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) — 远程 MCP 服务器合集 📈涨势好 🏆热门 🛠️活跃维护 | 5254 | ★★★★☆ | - | 2026-10-09 |
-| 21 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. 🔥爆火 🏆热门 🆕新锐 📚文档完善 🛠️活跃维护 | 5090 | ★★★★★ | Python | 2026-11-27 |
-| 22 | [nykooi1/vibe-wise](https://github.com/nykooi1/vibe-wise) — Claude Code / Codex 插件：AI 写代码的同时教你学会构建 | 4521 | ★★★☆☆ | Python | 2026-10-09 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) — 让 AI 智能体逆向分析一切：从应用行为深入到原生二进制文件。 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 495310 | ★★★★★ | TypeScript | 2026-10-10 |
+| 2 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) — 用 AI 智能体克隆任何爆款视频：不止脚本，整套流程——换脸、换台词、换 B-roll，一次出 100 个变体 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 33084 | ★★★★★ | TypeScript | 2026-10-09 |
+| 3 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) — 自托管健身与体重记录：计划训练、记组数（超级组/热身/有氧）、看肌肉训练与疲劳状态 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 26215 | ★★★★★ | JavaScript | 2026-10-09 |
+| 4 | [lexmount/moli](https://github.com/lexmount/moli) — 给 AI 智能体用的最佳无头浏览器：轻量、快速、高兼容，Rust 编写 📈涨势好 🏆热门 🛠️活跃维护 | 25057 | ★★★★☆ | Rust | 2026-10-09 |
+| 5 | [google/artemis](https://github.com/google/artemis) — 把自然语言指令变成可靠的安卓自动化：端到端流程、日志抓取、系统集成 🔥爆火 🏆热门 📚文档完善 | 18868 | ★★★★★ | Python | 2026-10-09 |
+| 6 | [yc-software/qm](https://github.com/yc-software/qm) — 多人协作的 Agent 工作台 📈涨势好 🏆热门 🛠️活跃维护 | 16583 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) — 开源 AI 同事，每个配一台自己的电脑：浏览器、文件、工具，所有动作先决策后执行 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 15026 | ★★★★★ | TypeScript | 2026-10-09 |
+| 8 | [trycompai/crm](https://github.com/trycompai/crm) — 为 AI 智能体设计的开源 CRM，Agent 优先 🏆热门 | 12413 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 9 | [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) — 让 AI 编程智能体过滤掉平庸的 AI 生成 UI、文案和代码的规则集 📈涨势好 🏆热门 🛠️活跃维护 | 11196 | ★★★★☆ | Python | 2026-10-09 |
+| 10 | [makecindy/cindy](https://github.com/makecindy/cindy) — 想到就能做到：开源、开箱即用的 AI 智能体 📈涨势好 🏆热门 🛠️活跃维护 | 11157 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 11 | [zai-org/ZCode](https://github.com/zai-org/ZCode) — Z.ai 的编程智能体框架：强大、智能、可扩展 📈涨势好 🏆热门 🛠️活跃维护 | 9147 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 12 | [deeplethe/utopia](https://github.com/deeplethe/utopia) — 全球首个开源企业级世界模型 🏆热门 🛠️活跃维护 | 9050 | ★★★★☆ | Rust | 2026-10-09 |
+| 13 | [Louis-CFM/coucou](https://github.com/Louis-CFM/coucou) — Mac 刘海屏和 iPhone 上的小伙伴：盯着你的 AI 编程智能体（Claude Code、Codex、Cursor、Gemini CLI 等）的状态 🏆热门 📚文档完善 🛠️活跃维护 | 7641 | ★★★★☆ | Swift | 2026-10-09 |
+| 14 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) — 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 📈涨势好 🏆热门 🛠️活跃维护 | 7324 | ★★★★☆ | TypeScript | 2026-11-04 |
+| 15 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the… 📈涨势好 🏆热门 🆕新锐 📚文档完善 🛠️活跃维护 | 7193 | ★★★★★ | Rust | 2026-11-22 |
+| 16 | [ShawnPana/phone-harness](https://github.com/ShawnPana/phone-harness) — 让你的智能体操控你的手机 📈涨势好 🏆热门 🛠️活跃维护 | 7145 | ★★★★☆ | Python | 2026-10-09 |
+| 17 | [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) — Windows 视频播放与采集增强工具：DLSS 5 超分，实时预览 📈涨势好 🏆热门 🛠️活跃维护 | 7098 | ★★★★☆ | C++ | 2026-10-09 |
+| 18 | [aicodeking/leanrea](https://github.com/aicodeking/leanrea) — 仅 8KB 的 skill，用于替代 REA（Reverse Engineer Anything）：纯 CLI 工具，无需 MCP。实测快 38%、成本低 35%。 📈涨势好 🏆热门 | 5459 | ★★★★☆ | Python | 2026-10-18 |
+| 19 | [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) — 远程 MCP 服务器合集 📈涨势好 🏆热门 🛠️活跃维护 | 5338 | ★★★★☆ | - | 2026-10-09 |
+| 20 | [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel) — 开源 AI 社媒智能体：发现趋势、创作内容、全平台发布，学习小红书抖音打法 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 5323 | ★★★★★ | Python | 2026-10-09 |
+| 21 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. 📈涨势好 🏆热门 🆕新锐 📚文档完善 🛠️活跃维护 | 5158 | ★★★★★ | Python | 2026-11-27 |
+| 22 | [nykooi1/vibe-wise](https://github.com/nykooi1/vibe-wise) — Claude Code / Codex 插件：AI 写代码的同时教你学会构建 | 4532 | ★★★☆☆ | Python | 2026-10-09 |
 | 23 | [mhtsec/ARTEX](https://github.com/mhtsec/ARTEX) — AI 自主渗透测试系统，百度 agent+ 攻防挑战赛冠军项目 🔥爆火 🆕新锐 🛠️活跃维护 | 4424 | ★★★★☆ | Go | 2026-10-09 |
-| 24 | [yetone/cumora](https://github.com/yetone/cumora) — 智能体团队的聚集地：跨平台团队聊天，AI 智能体是一等公民，支持云端或自带模型 | 4278 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 25 | [Jakubantalik/thinking-orbs](https://github.com/Jakubantalik/thinking-orbs) — AI 界面的圆点思考加载动画：9 种精调样式、两种尺寸、自动深浅色 | 4200 | ★★★☆☆ | TypeScript | 2026-10-09 |
+| 24 | [yetone/cumora](https://github.com/yetone/cumora) — 智能体团队的聚集地：跨平台团队聊天，AI 智能体是一等公民，支持云端或自带模型 | 4280 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 25 | [Jakubantalik/thinking-orbs](https://github.com/Jakubantalik/thinking-orbs) — AI 界面的圆点思考加载动画：9 种精调样式、两种尺寸、自动深浅色 | 4208 | ★★★☆☆ | TypeScript | 2026-10-09 |
 | 26 | [tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory) — AI 智能体长期记忆运行时：Markdown 为真理源，本地排序检索，独立的睡眠时记忆管理 📚文档完善 | 4053 | ★★★★☆ | Python | 2026-10-09 |
-| 27 | [zeronsh/zeron](https://github.com/zeronsh/zeron) — Claude Code、Codex、Cursor、Devin 等编程智能体的原生控制台 🛠️活跃维护 | 3898 | ★★★★☆ | Rust | 2026-10-09 |
-| 28 | [shadcn-ui/lint](https://github.com/shadcn-ui/lint) — 面向智能体的 Tailwind 设计系统 linter：写智能体可验证的设计规则 | 3838 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 29 | [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) — 统一稳定的 RSI 平台（智能体运行时） 🛠️活跃维护 | 3421 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 30 | [QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) — 实时语音运行时：让智能体持续说话、干活、在线 🛠️活跃维护 | 3359 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 31 | [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) — 整个代码库与数据库结构的持久化 Git 版本地图，编程智能体动手前先读，本地优先 📚文档完善 🛠️活跃维护 | 3269 | ★★★★☆ | Go | 2026-10-09 |
-| 32 | [fuxicodex/Fuxi](https://github.com/fuxicodex/Fuxi) — 终端里的高速 AI 编程智能体：改代码、跑命令、调工具，成本感知路由，自包含 📚文档完善 | 3158 | ★★★★☆ | Python | 2026-10-09 |
+| 27 | [zeronsh/zeron](https://github.com/zeronsh/zeron) — Claude Code、Codex、Cursor、Devin 等编程智能体的原生控制台 🛠️活跃维护 | 3909 | ★★★★☆ | Rust | 2026-10-09 |
+| 28 | [shadcn-ui/lint](https://github.com/shadcn-ui/lint) — 面向智能体的 Tailwind 设计系统 linter：写智能体可验证的设计规则 | 3842 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 29 | [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) — 统一稳定的 RSI 平台（智能体运行时） 📈涨势好 🛠️活跃维护 | 3451 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 30 | [QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) — 实时语音运行时：让智能体持续说话、干活、在线 🛠️活跃维护 | 3369 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 31 | [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) — 整个代码库与数据库结构的持久化 Git 版本地图，编程智能体动手前先读，本地优先 📚文档完善 🛠️活跃维护 | 3288 | ★★★★☆ | Go | 2026-10-09 |
+| 32 | [fuxicodex/Fuxi](https://github.com/fuxicodex/Fuxi) — 终端里的高速 AI 编程智能体：改代码、跑命令、调工具，成本感知路由，自包含 📚文档完善 | 3157 | ★★★★☆ | Python | 2026-10-09 |
 | 33 | [EvoMap/AutoResearch](https://github.com/EvoMap/AutoResearch) — 从想法到论文级证据的 AI/ML 研究智能体，EvoMap 开源项目 | 3126 | ★★★☆☆ | Python | 2026-10-09 |
-| 34 | [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) — 以证据为先、面向 AI 智能体（Codex、Claude Code）的家谱研究技能：覆盖前苏联地区的教会簿册、民事、军事、流放与镇压记录，并用你的语言回复。 📚文档完善 🛠️活跃维护 | 3043 | ★★★★☆ | Python | 2026-10-26 |
-| 35 | [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) — x64dbg 的原生 MCP 插件：通过 HTTP 暴露调试器全部功能，智能体可连 📚文档完善 | 2966 | ★★★★☆ | Zig | 2026-10-09 |
+| 34 | [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) — 以证据为先、面向 AI 智能体（Codex、Claude Code）的家谱研究技能：覆盖前苏联地区的教会簿册、民事、军事、流放与镇压记录，并用你的语言回复。 📚文档完善 🛠️活跃维护 | 3050 | ★★★★☆ | Python | 2026-10-26 |
+| 35 | [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) — x64dbg 的原生 MCP 插件：通过 HTTP 暴露调试器全部功能，智能体可连 📚文档完善 | 2972 | ★★★★☆ | Zig | 2026-10-09 |
 | 36 | [xzf-thu/VoiceMem](https://github.com/xzf-thu/VoiceMem) — 下一代语音智能体的基础设施：通用记忆，分左右脑架构 📚文档完善 | 2910 | ★★★★☆ | Python | 2026-10-09 |
 | 37 | [wang2122/sprix-sage-router](https://github.com/wang2122/sprix-sage-router) — Sprix AI 的状态感知路由：SELF / COLLABORATE / HANDOFF 三种模式调度 A2A 智能体网络 | 2873 | ★★★☆☆ | Python | 2026-10-09 |
 | 38 | [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op… 🔥爆火 🆕新锐 📚文档完善 🛠️活跃维护 | 2756 | ★★★★★ | - | 2026-11-20 |
-| 39 | [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt) — 开源自托管 AI 漏洞研究工具：调度智能体发现并验证代码安全问题 📚文档完善 🛠️活跃维护 | 2652 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 40 | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) — AI 上下文的 ripgrep：零依赖 C++23 CLI + MCP 服务器，免读仓库直达想要的代码 📚文档完善 🛠️活跃维护 | 2595 | ★★★★☆ | C++ | 2026-10-09 |
-| 41 | [JosssphZhou/poki](https://github.com/JosssphZhou/poki) — 让 AI 智能体操作真实 iPhone。本地 MCP 服务器与智能体，无需越狱，无需额外硬件。 📚文档完善 🛠️活跃维护 | 2518 | ★★★★☆ | Swift | 2026-11-06 |
-| 42 | [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) — 精选逆向工程工具与学习资源，覆盖二进制、应用、固件、文件格式与协议。 🛠️活跃维护 | 2502 | ★★★★☆ | Python | 2026-10-10 |
+| 39 | [Kritt-ai/open-kritt](https://github.com/Kritt-ai/open-kritt) — 开源自托管 AI 漏洞研究工具：调度智能体发现并验证代码安全问题 📈涨势好 📚文档完善 🛠️活跃维护 | 2680 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 40 | [redhat-et/ripwire](https://github.com/redhat-et/ripwire) — AI 上下文的 ripgrep：零依赖 C++23 CLI + MCP 服务器，免读仓库直达想要的代码 📚文档完善 🛠️活跃维护 | 2600 | ★★★★☆ | C++ | 2026-10-09 |
+| 41 | [JosssphZhou/poki](https://github.com/JosssphZhou/poki) — 让 AI 智能体操作真实 iPhone。本地 MCP 服务器与智能体，无需越狱，无需额外硬件。 📈涨势好 📚文档完善 🛠️活跃维护 | 2541 | ★★★★☆ | Swift | 2026-11-06 |
+| 42 | [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) — 精选逆向工程工具与学习资源，覆盖二进制、应用、固件、文件格式与协议。 | 2511 | ★★★★☆ | Python | 2026-10-10 |
 | 43 | [QoderAI/better-harness](https://github.com/QoderAI/better-harness) — 编程智能体的开源 Harness 工程平台：harness 即代码、对照实验、证据审查 📚文档完善 | 2499 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 44 | [MemTensor/memmy-agent](https://github.com/MemTensor/memmy-agent) — 个人 AI 智能体与本地记忆中枢：给每个 AI 一份共享、完全可控的记忆和持久上下文 📚文档完善 🛠️活跃维护 | 2383 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 45 | [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) — 一张照片生成 AI 数字人 talking-head 视频：Renoise MCP 生成 + 5 种剪辑风格 + 48 个创作者级包装组件。 | 2329 | ★★★☆☆ | TypeScript | 2026-10-27 |
-| 46 | [memorax-ai/memorax-code](https://github.com/memorax-ai/memorax-code) — AI 编程记忆插件：把工程经验、仓库知识和你的工作方式变成持久可用的记忆 📚文档完善 🛠️活跃维护 | 2295 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 47 | [Anil-matcha/Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) — Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI 📚文档完善 | 2153 | ★★★★☆ | - | 2026-10-09 |
-| 48 | [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic) — 给它一段你喜欢的视频，就能生成同风格的新视频；由 Claude Code 或 Codex 组成的 AI 团队陪你一起策划、制作与审片。 📚文档完善 | 2089 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 49 | [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) — 在任何 Android 手机上解锁谷歌 Gemini「Rambler」自然语音听写与 AI 写作工具，无需 root。 🛠️活跃维护 | 2053 | ★★★★☆ | Kotlin | 2026-10-09 |
-| 50 | [czg86389-hub/muse2api](https://github.com/czg86389-hub/muse2api) — 把 Muse 逆向封装成 OpenAI 兼容接口：对话、文生图、视频生成，多账号轮转 📈涨势好 🛠️活跃维护 | 2043 | ★★★★☆ | Python | 2026-10-09 |
+| 44 | [MemTensor/memmy-agent](https://github.com/MemTensor/memmy-agent) — 个人 AI 智能体与本地记忆中枢：给每个 AI 一份共享、完全可控的记忆和持久上下文 📚文档完善 🛠️活跃维护 | 2385 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 45 | [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) — 一张照片生成 AI 数字人 talking-head 视频：Renoise MCP 生成 + 5 种剪辑风格 + 48 个创作者级包装组件。 | 2336 | ★★★☆☆ | TypeScript | 2026-10-27 |
+| 46 | [memorax-ai/memorax-code](https://github.com/memorax-ai/memorax-code) — AI 编程记忆插件：把工程经验、仓库知识和你的工作方式变成持久可用的记忆 📚文档完善 🛠️活跃维护 | 2305 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 47 | [Anil-matcha/Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) — Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI 📚文档完善 | 2152 | ★★★★☆ | - | 2026-10-09 |
+| 48 | [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic) — 给它一段你喜欢的视频，就能生成同风格的新视频；由 Claude Code 或 Codex 组成的 AI 团队陪你一起策划、制作与审片。 📚文档完善 | 2096 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 49 | [czg86389-hub/muse2api](https://github.com/czg86389-hub/muse2api) — 把 Muse 逆向封装成 OpenAI 兼容接口：对话、文生图、视频生成，多账号轮转 📈涨势好 🛠️活跃维护 | 2080 | ★★★★☆ | Python | 2026-10-09 |
+| 50 | [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) — 在任何 Android 手机上解锁谷歌 Gemini「Rambler」自然语音听写与 AI 写作工具，无需 root。 🛠️活跃维护 | 2065 | ★★★★☆ | Kotlin | 2026-10-09 |
 
 ## 🧩 AI Skills · AI 技能
 
 | # | Project 项目 | ⭐ Stars | 🌟 评分 | Language 语言 | First seen 首次收录 |
 |---|---|---|---|---|---|
-| 1 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — Claude Code 短片 Skill：不用视频模型，43 种电影风格，每种含风格提示词和纯代码生成的样片 🔥爆火 🏆热门 📚文档完善 | 27304 | ★★★★★ | JavaScript | 2026-10-09 |
-| 2 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — Claude Code / Codex 的 AI 视频 Skill：用 Remotion 做电影级产品视频，152 张分镜卡、209 个运镜预览 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 25980 | ★★★★★ | TypeScript | 2026-10-09 |
-| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) — 免费开源 AI 办公套件：文档、表格、幻灯片、PDF、Markdown、HTML 编辑器，内置 AI 智能体，另有 CLI 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 13676 | ★★★★★ | TypeScript | 2026-10-09 |
-| 4 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) — 232 种像素艺术特效，每个都是一小段代码，另附 Claude Code Skill 帮你自创特效。 🔥爆火 🏆热门 | 11977 | ★★★★★ | JavaScript | 2026-10-31 |
-| 5 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) — 11 个免费 Claude Skill 克隆任何 App：逆向、重构、测 bug、修用户痛点，MIT 开源 📈涨势好 🏆热门 📚文档完善 | 11880 | ★★★★☆ | Python | 2026-10-09 |
-| 6 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) — 免费 SEO MCP 服务器 + 开源 SEO/GEO Skills：关键词研究、排名跟踪、审计、外链、AI 可见度 🏆热门 📚文档完善 🛠️活跃维护 | 11764 | ★★★★☆ | Shell | 2026-10-09 |
-| 7 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — Claude Skill：把任何流程、想法或问题设计成 ICM 工作区（文件夹结构即智能体架构），或重组现有项目 🔥爆火 🏆热门 | 10317 | ★★★★☆ | Python | 2026-10-09 |
-| 8 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) — 让 Claude 改装你的任何 PC 游戏：侦察、逆向、FAL MCP，Skill + 工具链 🏆热门 📚文档完善 🛠️活跃维护 | 10114 | ★★★★☆ | Python | 2026-10-09 |
-| 9 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) — Claude、Gemini CLI、Codex 等智能体用的全套 Logo 设计 Skill：原理、流程、SVG 工艺、测试工具 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 8931 | ★★★★★ | HTML | 2026-10-09 |
-| 10 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — 根据照片找拍摄地点的 Agent Skill：OpenStreetMap 几何、天际线高程、卫星图与街景交叉验证 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 8362 | ★★★★★ | Python | 2026-10-09 |
-| 11 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) — AI 短剧制作 Skill 合集：拆角色、排大纲、出场景道具设定、写剧本、切分镜 📈涨势好 🏆热门 | 7598 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 12 | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) — 把 ASD-STE100 简明技术英语规则做成 Claude Code Skill，改写含糊的英文 📈涨势好 🏆热门 🛠️活跃维护 | 7299 | ★★★★☆ | Python | 2026-10-09 |
-| 13 | [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts) — 给 AI 智能体的数据可视化 Skill：把数据变成精美可交互的 HTML 图表 🏆热门 📚文档完善 | 7110 | ★★★★☆ | HTML | 2026-10-09 |
-| 14 | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) — 用一页 HTML 回答难题的 Agent Skill：让 AI 智能体把复杂问题讲成人能读的一页纸 🏆热门 📚文档完善 🛠️活跃维护 | 6891 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 15 | [s1dashu/ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) — 极简圆润微拟物风 IP 吉祥物 Logo 生成 Skill，紧凑高效 🏆热门 | 6856 | ★★★★☆ | - | 2026-10-09 |
-| 16 | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) — 做高级沉浸式滚动网站的 Agent Skill，支持 Codex、Claude Code 等编程智能体 🔥爆火 🏆热门 📚文档完善 | 5945 | ★★★★★ | JavaScript | 2026-10-09 |
-| 17 | [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills) — 不止研究，更要构建：把畅销 App 的模式变成原生级移动端界面的 Agent Skills 🏆热门 | 5873 | ★★★★☆ | - | 2026-10-09 |
-| 18 | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) — 开源 AI 短剧/漫剧创作 Skill 合集：剧本、角色资产、分镜、图/视频提示词、审查，适配 Claude Code 与 Codex 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 5549 | ★★★★★ | Python | 2026-10-09 |
-| 19 | [Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) — Qwen-Image 2.1 姿势出图 skill：NSFW LoRA + 136 种 VNCCS 人偶姿势控制，支持 Claude Code、Codex、Cursor、OpenClaw。 📈涨势好 🏆热门 🛠️活跃维护 | 5413 | ★★★★☆ | JavaScript | 2026-10-14 |
-| 20 | [feitangyuan/onetake](https://github.com/feitangyuan/onetake) — 永不切镜头的运镜短片：每个节拍从上一个生长出来，一镜到底，连续性由 oracle 度量 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 5047 | ★★★★★ | Python | 2026-10-09 |
-| 21 | [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) — 让 LLM 用 ASD-STE100 简明技术英语写文档的 Agent Skill 🛠️活跃维护 | 4835 | ★★★★☆ | Python | 2026-10-09 |
-| 22 | [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy) — AI 智能体反偷懒 Skill：核心是深度树方法，把任务拆 N 层，每片叶子给足时间预算 📚文档完善 | 4596 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 23 | [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) — 11 个免费 Claude Skill 运营 LinkedIn 账号：21 种钩子公式发帖、评论回复、主页评分、周计划 📚文档完善 | 4337 | ★★★★☆ | Python | 2026-10-09 |
-| 24 | [lennney/stop-that-shit](https://github.com/lennney/stop-that-shit) — 别再造史了：面向 Codex/GPT 的多平台 Hook + Skill 守卫，拦截 AI 编程智能体无意义的哈希、校验和与任务范围膨胀 📚文档完善 🛠️活跃维护 | 4229 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 25 | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) — 去 AI 味写作 Skill：兼容 Agent Skills 的智能体通用，Claude Code、Codex、Grok 等有原生插件 📚文档完善 🛠️活跃维护 | 4072 | ★★★★☆ | Python | 2026-10-09 |
-| 26 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) — 输入主题，输出带解说的动画讲解视频：Claude Code / Codex Skill，黑底动态图形风 📈涨势好 📚文档完善 🛠️活跃维护 | 3985 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 1 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — Claude Code 短片 Skill：不用视频模型，43 种电影风格，每种含风格提示词和纯代码生成的样片 🔥爆火 🏆热门 📚文档完善 | 27685 | ★★★★★ | JavaScript | 2026-10-09 |
+| 2 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — Claude Code / Codex 的 AI 视频 Skill：用 Remotion 做电影级产品视频，152 张分镜卡、209 个运镜预览 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 26234 | ★★★★★ | TypeScript | 2026-10-09 |
+| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) — 免费开源 AI 办公套件：文档、表格、幻灯片、PDF、Markdown、HTML 编辑器，内置 AI 智能体，另有 CLI 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 13903 | ★★★★★ | TypeScript | 2026-10-09 |
+| 4 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) — 232 种像素艺术特效，每个都是一小段代码，另附 Claude Code Skill 帮你自创特效。 🔥爆火 🏆热门 | 12144 | ★★★★★ | JavaScript | 2026-10-31 |
+| 5 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) — 11 个免费 Claude Skill 克隆任何 App：逆向、重构、测 bug、修用户痛点，MIT 开源 📈涨势好 🏆热门 📚文档完善 | 11935 | ★★★★☆ | Python | 2026-10-09 |
+| 6 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) — 免费 SEO MCP 服务器 + 开源 SEO/GEO Skills：关键词研究、排名跟踪、审计、外链、AI 可见度 🏆热门 📚文档完善 🛠️活跃维护 | 11777 | ★★★★☆ | Shell | 2026-10-09 |
+| 7 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — Claude Skill：把任何流程、想法或问题设计成 ICM 工作区（文件夹结构即智能体架构），或重组现有项目 🔥爆火 🏆热门 | 10784 | ★★★★☆ | Python | 2026-10-09 |
+| 8 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) — 让 Claude 改装你的任何 PC 游戏：侦察、逆向、FAL MCP，Skill + 工具链 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 10138 | ★★★★★ | Python | 2026-10-09 |
+| 9 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) — Claude、Gemini CLI、Codex 等智能体用的全套 Logo 设计 Skill：原理、流程、SVG 工艺、测试工具 🔥爆火 🏆热门 📚文档完善 🛠️活跃维护 | 9031 | ★★★★★ | HTML | 2026-10-09 |
+| 10 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — 根据照片找拍摄地点的 Agent Skill：OpenStreetMap 几何、天际线高程、卫星图与街景交叉验证 📈涨势好 🏆热门 📚文档完善 | 8396 | ★★★★☆ | Python | 2026-10-09 |
+| 11 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) — AI 短剧制作 Skill 合集：拆角色、排大纲、出场景道具设定、写剧本、切分镜 📈涨势好 🏆热门 🛠️活跃维护 | 7624 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 12 | [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) — 把 ASD-STE100 简明技术英语规则做成 Claude Code Skill，改写含糊的英文 📈涨势好 🏆热门 🛠️活跃维护 | 7332 | ★★★★☆ | Python | 2026-10-09 |
+| 13 | [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts) — 给 AI 智能体的数据可视化 Skill：把数据变成精美可交互的 HTML 图表 🏆热门 📚文档完善 | 7121 | ★★★★☆ | HTML | 2026-10-09 |
+| 14 | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) — 用一页 HTML 回答难题的 Agent Skill：让 AI 智能体把复杂问题讲成人能读的一页纸 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 6913 | ★★★★★ | JavaScript | 2026-10-09 |
+| 15 | [s1dashu/ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) — 极简圆润微拟物风 IP 吉祥物 Logo 生成 Skill，紧凑高效 🏆热门 | 6859 | ★★★★☆ | - | 2026-10-09 |
+| 16 | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) — 做高级沉浸式滚动网站的 Agent Skill，支持 Codex、Claude Code 等编程智能体 🔥爆火 🏆热门 📚文档完善 | 6157 | ★★★★★ | JavaScript | 2026-10-09 |
+| 17 | [Appllama/appllama-skills](https://github.com/Appllama/appllama-skills) — 不止研究，更要构建：把畅销 App 的模式变成原生级移动端界面的 Agent Skills 📈涨势好 🏆热门 | 5894 | ★★★★☆ | - | 2026-10-09 |
+| 18 | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) — 开源 AI 短剧/漫剧创作 Skill 合集：剧本、角色资产、分镜、图/视频提示词、审查，适配 Claude Code 与 Codex 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 5600 | ★★★★★ | Python | 2026-10-09 |
+| 19 | [Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) — Qwen-Image 2.1 姿势出图 skill：NSFW LoRA + 136 种 VNCCS 人偶姿势控制，支持 Claude Code、Codex、Cursor、OpenClaw。 📈涨势好 🏆热门 🛠️活跃维护 | 5434 | ★★★★☆ | JavaScript | 2026-10-14 |
+| 20 | [feitangyuan/onetake](https://github.com/feitangyuan/onetake) — 永不切镜头的运镜短片：每个节拍从上一个生长出来，一镜到底，连续性由 oracle 度量 📈涨势好 🏆热门 📚文档完善 🛠️活跃维护 | 5085 | ★★★★★ | Python | 2026-10-09 |
+| 21 | [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) — 让 LLM 用 ASD-STE100 简明技术英语写文档的 Agent Skill 🛠️活跃维护 | 4848 | ★★★★☆ | Python | 2026-10-09 |
+| 22 | [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy) — AI 智能体反偷懒 Skill：核心是深度树方法，把任务拆 N 层，每片叶子给足时间预算 📚文档完善 | 4604 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 23 | [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) — 11 个免费 Claude Skill 运营 LinkedIn 账号：21 种钩子公式发帖、评论回复、主页评分、周计划 📈涨势好 📚文档完善 | 4365 | ★★★★☆ | Python | 2026-10-09 |
+| 24 | [lennney/stop-that-shit](https://github.com/lennney/stop-that-shit) — 别再造史了：面向 Codex/GPT 的多平台 Hook + Skill 守卫，拦截 AI 编程智能体无意义的哈希、校验和与任务范围膨胀 📚文档完善 🛠️活跃维护 | 4240 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 25 | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) — 去 AI 味写作 Skill：兼容 Agent Skills 的智能体通用，Claude Code、Codex、Grok 等有原生插件 📚文档完善 🛠️活跃维护 | 4077 | ★★★★☆ | Python | 2026-10-09 |
+| 26 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) — 输入主题，输出带解说的动画讲解视频：Claude Code / Codex Skill，黑底动态图形风 📈涨势好 📚文档完善 🛠️活跃维护 | 4014 | ★★★★☆ | TypeScript | 2026-10-09 |
 | 27 | [mcncarl/jianying-headless](https://github.com/mcncarl/jianying-headless) — 剪映草稿原生解析、隔离剪辑导出、独立 Agent Skill（私有源预览） 🔥爆火 🛠️活跃维护 | 3925 | ★★★★☆ | Python | 2026-10-09 |
-| 28 | [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu) — 把 AI 生成的日语润色成自然日语的 Agent Skill 🛠️活跃维护 | 3694 | ★★★★☆ | Python | 2026-10-09 |
-| 29 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) — 开源、本地优先的对话式 AI 视频剪辑器：专业多轨时间线、Agent Skills、MCP 集成、Remotion 渲染 📚文档完善 🛠️活跃维护 | 3548 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 30 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) — Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantiz… 📈涨势好 🆕新锐 📚文档完善 🛠️活跃维护 | 3320 | ★★★★☆ | Python | 2026-11-17 |
-| 31 | [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) — Agent 技能：一句话描述你的技术栈，即可生成带官方 Logo 的架构图。 | 3168 | ★★★★☆ | TypeScript | 2026-11-02 |
-| 32 | [chengyi-ai/native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) — 保留视频内嵌字幕、精确取帧并生成 3:4 社交长图的 Agent Skill 🛠️活跃维护 | 3041 | ★★★★☆ | Python | 2026-10-09 |
-| 33 | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) — 基于 TypeSafe System One API 做开发的 Agent Skills | 2941 | ★★★☆☆ | - | 2026-10-09 |
-| 34 | [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) — 把 Claude Code / Codex 变成动态设计工作室的 Agent Skill：配音驱动讲解视频，逐词对口型 📈涨势好 📚文档完善 🛠️活跃维护 | 2746 | ★★★★☆ | HTML | 2026-10-09 |
-| 35 | [achimala/dream-loop](https://github.com/achimala/dream-loop) — 用 Blender + 图像生成 + 子智能体评审做惊艳 3D 视觉的 Agent Skill 🛠️活跃维护 | 2701 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 36 | [cbrock84/headcount](https://github.com/cbrock84/headcount) — 按公司架构组织的智能体：15+ 部门、125+ Skill，各自独立安装，引用标准与规范 📚文档完善 | 2617 | ★★★★☆ | Markdown | 2026-10-09 |
-| 37 | [gnipbao/story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) — 把中文故事文案或有序图片变成手绘日记风动画（无声 MP4）的 Agent Skill | 2599 | ★★★☆☆ | HTML | 2026-10-09 |
-| 38 | [coldteadotai/pr-lens](https://github.com/coldteadotai/pr-lens) — 代码评审快 100 倍：把每个 PR 画成动态架构与数据流漫游，直接嵌在 PR 里 🛠️活跃维护 | 2478 | ★★★★☆ | TypeScript | 2026-10-09 |
-| 39 | [tourmind-com/Tourmind-Booking-Skills](https://github.com/tourmind-com/Tourmind-Booking-Skills) — 端到端订酒店订机票的 AI 智能体 Skill：跨 OTA 比价、搜索验证真实房态 📚文档完善 | 2438 | ★★★★☆ | Python | 2026-10-09 |
-| 40 | [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) — 专业编剧、电视剧写作与戏剧构作的 Agent Skills | 2302 | ★★★★☆ | Python | 2026-10-09 |
-| 41 | [coji/natural-japanese](https://github.com/coji/natural-japanese) — 把工作日语写得易读易懂的 Agent Skill（日语） | 2112 | ★★★☆☆ | Python | 2026-10-09 |
-| 42 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — An Agent Skill for making pixel art games and animations 🔥爆火 🆕新锐 🛠️活跃维护 | 2112 | ★★★★☆ | JavaScript | 2026-12-05 |
-| 43 | [boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill) — 复刻网站的 Agent Skill：抓只读镜像、从压缩代码逐行还原、自动比对验收 📚文档完善 | 1926 | ★★★★☆ | JavaScript | 2026-10-09 |
-| 44 | [juliobsz/skills](https://github.com/juliobsz/skills) — 一行命令打造获奖级网站的 Agent 技能。 🛠️活跃维护 | 1871 | ★★★★☆ | JavaScript | 2026-10-13 |
-| 45 | [undefined-ui/second-brain-os](https://github.com/undefined-ui/second-brain-os) — 会自我维护的 AI 第二大脑：完整指南、初始知识库、Agent Skills 与脚本，在 Claude 里自组织 📚文档完善 | 1660 | ★★★★☆ | HTML | 2026-10-09 |
-| 46 | [echris6/motion-video-kit](https://github.com/echris6/motion-video-kit) — Claude Code 商务视频 Skill 套件：独立评审循环、28 部发布会影片的运镜原理、质量基线 | 1508 | ★★★☆☆ | Python | 2026-10-09 |
-| 47 | [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) — Hermes 智能体的模型路由、记忆、压缩、Skill 选择、电脑与浏览器操作（也支持 Claude Code / Codex） | 1387 | ★★★☆☆ | Python | 2026-10-09 |
-| 48 | [Anionex/agent-vision-toolkit](https://github.com/Anionex/agent-vision-toolkit) — 给纯文本模型设计的视觉工具箱和 Skill：多图理解、图片问答、前端 UI 还原、GUI 自动化，可无缝接主流智能体，直接识别粘贴图片 📚文档完善 | 1267 | ★★★☆☆ | Python | 2026-10-09 |
-| 49 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) — Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet. 📈涨势好 🆕新锐 | 935 | ★★★★☆ | JavaScript | 2026-11-26 |
-| 50 | [karanb192/itr-wala](https://github.com/karanb192/itr-wala) — 在终端里报印度个税（ITR）：确定性税引擎，双税制，AY 2026-27，Claude Code / Codex / Gemini 可用 📚文档完善 | 893 | ★★★☆☆ | Python | 2026-10-09 |
+| 28 | [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu) — 把 AI 生成的日语润色成自然日语的 Agent Skill 🛠️活跃维护 | 3709 | ★★★★☆ | Python | 2026-10-09 |
+| 29 | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) — 开源、本地优先的对话式 AI 视频剪辑器：专业多轨时间线、Agent Skills、MCP 集成、Remotion 渲染 📚文档完善 🛠️活跃维护 | 3567 | ★★★★☆ | TypeScript | 2026-10-09 |
+| 30 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) — Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantiz… 📈涨势好 🆕新锐 📚文档完善 🛠️活跃维护 | 3341 | ★★★★☆ | Python | 2026-11-17 |
+| 31 | [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram) — Agent 技能：一句话描述你的技术栈，即可生成带官方 Logo 的架构图。 🛠️活跃维护 | 3185 | ★★★★☆ | TypeScript | 2026-11-02 |
+| 32 | [chengyi-ai/native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) — 保留视频内嵌字幕、精确取帧并生成 3:4 社交长图的 Agent Skill 🛠️活跃维护 | 3043 | ★★★★☆ | Python | 2026-10-09 |
+| 33 | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) — 基于 TypeSafe System One API 做开发的 Agent Skills | 2943 | ★★★☆☆ | - | 2026-10-09 |
+| 34 | [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) — 把 Claude Code / Codex 变成动态设计工作室的 Agent Skill：配音驱动讲解视频，逐词对口型 📚文档完善 🛠️活跃维护 | 2765 | ★★★★☆ | HTML | 2026-10-09 |
+| 35 | [achimala/dream-loop](https://github.com/achimala/dream-loop) — 用 Blender + 图像生成 + 子智能体评审做惊艳 3D 视觉的 Agent Skill 📈涨势好 🛠️活跃维护 | 2741 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 36 | [cbrock84/headcount](https://github.com/cbrock84/headcount) — 按公司架构组织的智能体：15+ 部门、125+ Skill，各自独立安装，引用标准与规范 📚文档完善 | 2622 | ★★★★☆ | Markdown | 2026-10-09 |
+| 37 | [gnipbao/story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) — 把中文故事文案或有序图片变成手绘日记风动画（无声 MP4）的 Agent Skill | 2604 | ★★★☆☆ | HTML | 2026-10-09 |
+| 38 | [coldteadotai/pr-lens](https://github.com/coldteadotai/pr-lens) — 代码评审快 100 倍：把每个 PR 画成动态架构与数据流漫游，直接嵌在 PR 里 🛠️活跃维护 | 2477 | ★★★☆☆ | TypeScript | 2026-10-09 |
+| 39 | [tourmind-com/Tourmind-Booking-Skills](https://github.com/tourmind-com/Tourmind-Booking-Skills) — 端到端订酒店订机票的 AI 智能体 Skill：跨 OTA 比价、搜索验证真实房态 📚文档完善 🛠️活跃维护 | 2440 | ★★★★☆ | Python | 2026-10-09 |
+| 40 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — An Agent Skill for making pixel art games and animations 🔥爆火 🆕新锐 🛠️活跃维护 | 2345 | ★★★★☆ | JavaScript | 2026-12-05 |
+| 41 | [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) — 专业编剧、电视剧写作与戏剧构作的 Agent Skills | 2311 | ★★★★☆ | Python | 2026-10-09 |
+| 42 | [coji/natural-japanese](https://github.com/coji/natural-japanese) — 把工作日语写得易读易懂的 Agent Skill（日语） | 2118 | ★★★☆☆ | Python | 2026-10-09 |
+| 43 | [boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill) — 复刻网站的 Agent Skill：抓只读镜像、从压缩代码逐行还原、自动比对验收 📚文档完善 | 1933 | ★★★★☆ | JavaScript | 2026-10-09 |
+| 44 | [juliobsz/skills](https://github.com/juliobsz/skills) — 一行命令打造获奖级网站的 Agent 技能。 📈涨势好 🛠️活跃维护 | 1903 | ★★★★☆ | JavaScript | 2026-10-13 |
+| 45 | [undefined-ui/second-brain-os](https://github.com/undefined-ui/second-brain-os) — 会自我维护的 AI 第二大脑：完整指南、初始知识库、Agent Skills 与脚本，在 Claude 里自组织 📚文档完善 | 1661 | ★★★★☆ | HTML | 2026-10-09 |
+| 46 | [echris6/motion-video-kit](https://github.com/echris6/motion-video-kit) — Claude Code 商务视频 Skill 套件：独立评审循环、28 部发布会影片的运镜原理、质量基线 | 1509 | ★★★☆☆ | Python | 2026-10-09 |
+| 47 | [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) — Hermes 智能体的模型路由、记忆、压缩、Skill 选择、电脑与浏览器操作（也支持 Claude Code / Codex） | 1386 | ★★★☆☆ | Python | 2026-10-09 |
+| 48 | [Anionex/agent-vision-toolkit](https://github.com/Anionex/agent-vision-toolkit) — 给纯文本模型设计的视觉工具箱和 Skill：多图理解、图片问答、前端 UI 还原、GUI 自动化，可无缝接主流智能体，直接识别粘贴图片 📚文档完善 | 1269 | ★★★★☆ | Python | 2026-10-09 |
+| 49 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & … 🆕新锐 📚文档完善 🛠️活跃维护 | 1152 | ★★★★☆ | TypeScript | 2026-12-10 |
+| 50 | [Moh4696/inkworks-skill](https://github.com/Moh4696/inkworks-skill) — Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet. 📈涨势好 🆕新锐 | 965 | ★★★★☆ | JavaScript | 2026-11-26 |
