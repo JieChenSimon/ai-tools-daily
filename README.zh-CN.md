@@ -22,7 +22,7 @@
 <table>
   <tr>
     <td align="center" width="20%"><a href="CATEGORIES.md#agent">🤖<br/><b>智能体</b><br/><sub>AI Agent · 62</sub></a></td>
-    <td align="center" width="20%"><a href="CATEGORIES.md#coding">💻<br/><b>编程开发</b><br/><sub>Coding · 18</sub></a></td>
+    <td align="center" width="20%"><a href="CATEGORIES.md#coding">💻<br/><b>编程开发</b><br/><sub>Coding · 19</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#image-video">🎨<br/><b>图像视频</b><br/><sub>Image & Video · 33</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#audio">🎙<br/><b>音频语音</b><br/><sub>Audio & Voice · 12</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#writing">✍️<br/><b>写作</b><br/><sub>Writing · 10</sub></a></td>
@@ -32,7 +32,7 @@
     <td align="center" width="20%"><a href="CATEGORIES.md#devtools">🛠️<br/><b>开发工具</b><br/><sub>Dev Tools · 41</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#data">📊<br/><b>数据分析</b><br/><sub>Data & Analysis · 2</sub></a></td>
     <td align="center" width="20%"><a href="CATEGORIES.md#chat">💬<br/><b>对话助手</b><br/><sub>Chat & Assistant · 23</sub></a></td>
-    <td align="center" width="20%"><a href="CATEGORIES.md#other">📦<br/><b>其他</b><br/><sub>Other · 15</sub></a></td>
+    <td align="center" width="20%"><a href="CATEGORIES.md#other">📦<br/><b>其他</b><br/><sub>Other · 14</sub></a></td>
   </tr>
 </table>
 
@@ -44,39 +44,40 @@
 
 | # | Project | ⭐ |
 |---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 511853 |
-| 2 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 44678 |
-| 3 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33601 |
-| 4 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 27821 |
-| 5 | [lexmount/moli](https://github.com/lexmount/moli) | 25613 |
-| 6 | [google/artemis](https://github.com/google/artemis) | 19795 |
-| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 16883 |
-| 8 | [yc-software/qm](https://github.com/yc-software/qm) | 16719 |
-| 9 | [trycompai/crm](https://github.com/trycompai/crm) | 12529 |
-| 10 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 12109 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 512929 |
+| 2 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 45571 |
+| 3 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 33677 |
+| 4 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 27929 |
+| 5 | [lexmount/moli](https://github.com/lexmount/moli) | 25634 |
+| 6 | [google/artemis](https://github.com/google/artemis) | 19842 |
+| 7 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 16916 |
+| 8 | [yc-software/qm](https://github.com/yc-software/qm) | 16725 |
+| 9 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | 12905 |
+| 10 | [trycompai/crm](https://github.com/trycompai/crm) | 12530 |
 
 ### 🧩 AI Skills Top
 
 | # | Project | ⭐ |
 |---|---|---|
-| 1 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 33644 |
-| 2 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 29251 |
-| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 15992 |
-| 4 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 15712 |
-| 5 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 14237 |
-| 6 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 13173 |
-| 7 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 13051 |
-| 8 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 10369 |
-| 9 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 10065 |
-| 10 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 9066 |
+| 1 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 33928 |
+| 2 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 29473 |
+| 3 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 16080 |
+| 4 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 15878 |
+| 5 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 14345 |
+| 6 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | 13182 |
+| 7 | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | 13116 |
+| 8 | [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) | 10385 |
+| 9 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 10120 |
+| 10 | [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 9117 |
 
 ## 📰 最新日报
 
-> ### [**2026-12-27**](daily/2026-12-27.md)
+> ### [**2026-12-28**](daily/2026-12-28.md)
 
 <details>
 <summary><b>📚 历史归档</b></summary>
 
+- [2026-12-28](daily/2026-12-28.md)
 - [2026-12-27](daily/2026-12-27.md)
 - [2026-12-26](daily/2026-12-26.md)
 - [2026-12-25](daily/2026-12-25.md)
@@ -136,7 +137,6 @@
 - [2026-10-30](daily/2026-10-30.md)
 - [2026-10-29](daily/2026-10-29.md)
 - [2026-10-28](daily/2026-10-28.md)
-- [2026-10-27](daily/2026-10-27.md)
 
 </details>
 
